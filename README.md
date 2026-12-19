@@ -4,7 +4,7 @@
 
 **Hypothesis (written before any experiment).** A fine-tuned ImageNet-pretrained ResNet18 will reach a higher phone-photo macro-F1 than a from-scratch CNN. However, both models will drop a lot from validation to phone photos, and the from-scratch model will drop more. Temperature scaling will lower ECE, and abstaining on low-confidence images will raise accuracy on the images the model does answer.
 
-> **Status.** The pilot (2 classes, 13 photos) is done; its results are in section 4. The final study uses **8 classes** with 29–43 phone photos each (284 in total). The 13 pilot photos in `data/pilot_phone/` were used to test the pipeline, so they will **never** be part of the final test set. The tools enforce this: both the upload notebook and `make_manifest.py` reject any photo that looks like a pilot photo.
+> **Status.** Done. Final results (8 classes, 284 phone photos, 3 seeds per model) are in section 4; the pilot (2 classes, 13 photos) is in section 5. The final study uses **8 classes** with 29–43 phone photos each (284 in total). The 13 pilot photos in `data/pilot_phone/` were used to test the pipeline, so they will **never** be part of the final test set. The tools enforce this: both the upload notebook and `make_manifest.py` reject any photo that looks like a pilot photo.
 
 ## 0. Workflow
 
@@ -96,7 +96,46 @@ Hyperparameters live in `configs/pilot.json`. All choices (epochs, temperature, 
 - **Calibration:** ECE (15 bins) and a reliability diagram, before and after temperature scaling. *T* is fitted by LBFGS on **val** logits only.
 - **Selective prediction:** the threshold is the confidence at which the model answers 90% of the **val** images. It is then applied unchanged to phone photos, and the coverage-accuracy curve is plotted.
 
-## 4. Pilot results (from-scratch baseline, 3 seeds)
+## 4. Final results (8 classes, 3 seeds per model)
+
+Phone test set evaluated once, after all choices were fixed on validation. Commit order on GitHub: test set `37ce5e7` (19 Dec, 16:13 +05) → first training run 18:34 +05 (`results/experiment_log.csv`, UTC). Reports: `results/final_report_main.json`, `results/final_report_bgaug.json`. *Process note:* in Colab, an older copy of `evaluate.py` (without the fruit-level bootstrap) was used by mistake. The reports were then regenerated from the same saved predictions with the current script. No model was retrained. All point estimates, ECE and coverage values are identical; the photo-level bootstrap CIs moved by at most 0.001, because both bootstraps share one random-number stream.
+
+**Headline: both models are near-perfect on web images and near chance on phone photos.**
+
+| Model | Val macro-F1 | Phone macro-F1 | Domain drop, 95% CI (photo / fruit bootstrap) |
+|---|---|---|---|
+| Scratch CNN | 0.983 ± 0.008 | **0.141 ± 0.013** (0.129, 0.154, 0.140) | 0.842 [0.816, 0.870] / [0.801, 0.899] |
+| ResNet18 fine-tuned | 0.987 ± 0.022 | **0.150 ± 0.028** (0.152, 0.177, 0.120) | 0.837 [0.807, 0.868] / [0.795, 0.890] |
+| ResNet18 + synthetic backgrounds | 0.991 ± 0.008 | **0.132 ± 0.014** (0.137, 0.142, 0.116) | 0.860 [0.833, 0.888] / [0.818, 0.915] |
+
+Chance-level macro-F1 for 8 classes is about 0.125. Mean ± std over 3 seeds; per-seed values in brackets.
+
+**Main comparison (pre-registered): fine-tuned − scratch on phone macro-F1 = +0.009**, 95% paired bootstrap CI [−0.018, +0.036]; fruit-level CI [−0.018, +0.040]. The CI includes 0, so **the hypothesis that fine-tuning helps is not supported** on this test set.
+
+**Calibration and selective prediction** (mean over 3 seeds; *T* fitted on val only):
+
+| Model | *T* | ECE val, before → after | ECE phone, before → after | Threshold (90% val coverage) | Phone coverage | Phone acc. on answered / on all |
+|---|---|---|---|---|---|---|
+| Scratch CNN | 0.68 | 0.015 → 0.008 | 0.559 → **0.636** | 0.970 | 29% | 22% / 19% |
+| ResNet18 fine-tuned | 0.65 | 0.011 → 0.006 | 0.549 → **0.637** | 0.983 | 14% | 33% / 21% |
+| ResNet18 + synthetic bg | 0.39 | 0.014 → 0.003 | 0.612 → **0.732** | 0.997 | 43% | 21% / 19% |
+
+**Negative result 1: temperature scaling made phone calibration worse for every model.** Validation is almost perfectly separable, so *T* < 1 and scaling sharpens every prediction. That helps in-distribution but adds over-confidence under the shift.
+
+**Negative result 2: synthetic backgrounds did not help.** On the synthetic-background validation split (`val_bg`), the extra experiment looks like a success: scratch 0.54, ResNet18 0.968, ResNet18 + bg_aug **0.985**. On real phone photos it is slightly worse than plain fine-tuning: −0.018, photo CI [−0.039, +0.003], fruit-level CI [−0.038, −0.002]. Pasting fruit onto random backgrounds does not model the real shift; a synthetic check gave the wrong answer.
+
+**Negative result 3: abstention barely helps.** The threshold chosen on validation is very high (0.97–0.997). ResNet18 then answers 14% of phone photos and is right on 33% of them, compared with 21% on all photos. Confidence does not separate right from wrong under this shift.
+
+**Where it fails** (ResNet18, seed-averaged predictions; `results/final_resnet18_ft_per_photo.csv`, `results/figures/final_resnet18_ft_confusion.png`):
+- **It collapses onto a few classes.** 114 of 284 photos are called *tomato* and 83 *red apple*. Accuracy per class: tomato 57%, red apple 45%, persimmon 26%, lemon 14%, green apple 11%, **mandarin, orange and pomegranate 0%**.
+- **Accuracy by condition** (correct / photos): white background 28/108 (26%), dark counter 21/119 (18%), in palm 8/57 (14%); side views ("above 60°") 38/157 (24%), top views 19/127 (15%); indoor evening 24/99 (24%), flash 20/99 (20%), daylight 13/86 (15%). No single condition explains the drop: even on a white background, the condition closest to Fruits-360, accuracy is only 26%.
+- **Failure gallery** (`results/figures/final_resnet18_ft_failures_by_cause.png`, causes in `results/failure_causes.csv`): 13 photos wrong in all 3 seeds, grouped by most likely cause: light 3, angle 3, background 3, look-alike class 4, label error 0. Groups were assigned by eye and are hypotheses, supported by the condition table above.
+
+**Interpretation.** Fruits-360 shows each fruit centred, filling a 100×100 frame, on pure white, from the side. The models learned colour and that framing well enough for 0.98 on validation, but not what makes a mandarin a mandarin. Under real photos they fall back on colour ("red-orange round → tomato"). A validation set from the same source as training could not warn us: it chose a temperature and a threshold that both made things worse.
+
+**Limitations.** One photographer, one kitchen, one phone. Orange and pomegranate come from a single fruit each, so their results describe one fruit, not the class (the fruit-level bootstrap cannot capture this). 284 photos give wide CIs for small differences. Fruits-360 validation contains the same physical fruit as training.
+
+## 5. Pilot results (from-scratch baseline, 3 seeds)
 
 | Metric | Value |
 |---|---|
@@ -129,7 +168,7 @@ The figure is in `results/figures/pilot_orange_mandarin_scratch_cnn_calibration.
 
 **Caveat:** 13 photos give very wide confidence intervals, and the pilot photos are not independent (several show the same fruit). These numbers only show that the pipeline works and what the final study needs: more photos, more distinct fruits, and a harder validation set.
 
-## 5. Reproduce
+## 6. Reproduce
 
 Hardware for the pilot: 2-core CPU, no GPU, about 9 minutes per scratch run. Software: Python 3.13, torch 2.16.0, torchvision 0.29.2 (`requirements.txt`).
 
@@ -147,12 +186,14 @@ For the final study, use `configs/final.json` (run `bash scripts/get_fruits360.s
 
 **Demo on a new photo:**
 ```bash
-python src/predict.py --config configs/pilot.json --model scratch_cnn \
-  --weights results/checkpoints/pilot_orange_mandarin_scratch_cnn_s0.pt --image path/to/photo.jpg
+python src/predict.py --config configs/final.json --model resnet18_ft \
+  --weights results/checkpoints/final_resnet18_ft_s0.pt --image path/to/photo.jpg
 ```
-Trained weights: *link to the GitHub Release goes here* (checkpoints are not committed).
+Trained weights (all 9 final runs, 251 MB): **https://github.com/noorion21/fruit-phone-shift/releases/tag/v1.0** (`weights_final.zip`; unzip into `results/`). Checkpoints are not committed to the repo.
 
-## 6. References
+Final runs: Google Colab, NVIDIA Tesla T4; torch 2.14.1+cu130, torchvision 0.29.1+cu130 (`results/environment_final.txt`). About 4.5 min per scratch run, 2 min per ResNet18 run. The failure gallery: `python src/failure_gallery.py --config configs/final.json --model resnet18_ft`.
+
+## 7. References
 
 - He, K. et al. (2016). Deep residual learning for image recognition. *CVPR*.
 - Guo, C. et al. (2017). On calibration of modern neural networks. *ICML*. (Temperature scaling, ECE.)

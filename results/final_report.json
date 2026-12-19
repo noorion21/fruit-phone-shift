@@ -30,6 +30,20 @@
    0.8158874485132267,
    0.8697050081474502
   ],
+  "domain_drop_ci95_cluster": [
+   0.8009967631731382,
+   0.8991484084790199
+  ],
+  "phone_fruits_per_class": {
+   "apple_green": 4,
+   "apple_red": 3,
+   "lemon": 2,
+   "mandarin": 2,
+   "orange": 1,
+   "persimmon": 2,
+   "pomegranate": 1,
+   "tomato": 3
+  },
   "calibration_selective": [
    {
     "seed": "s0",
@@ -1491,9 +1505,23 @@
   "phone_macro_f1_std": 0.02820047969481255,
   "domain_drop": 0.8368985973301655,
   "domain_drop_ci95": [
-   0.8067642757570523,
-   0.8683878569945775
+   0.8074418064775485,
+   0.8682530871247119
   ],
+  "domain_drop_ci95_cluster": [
+   0.7954665984253041,
+   0.8896388142203911
+  ],
+  "phone_fruits_per_class": {
+   "apple_green": 4,
+   "apple_red": 3,
+   "lemon": 2,
+   "mandarin": 2,
+   "orange": 1,
+   "persimmon": 2,
+   "pomegranate": 1,
+   "tomato": 3
+  },
   "calibration_selective": [
    {
     "seed": "s0",
@@ -2865,9 +2893,13 @@
   "diff": "resnet18_ft - scratch_cnn (phone macro-F1, mean over seeds)",
   "point": 0.008787110776103918,
   "ci95": [
-   -0.0186216607362534,
-   0.036820286199695865
+   -0.01837781873296948,
+   0.03631838862756117
   ],
-  "B": 10000
+  "B": 10000,
+  "ci95_cluster": [
+   -0.017912623735806835,
+   0.03952341994349153
+  ]
  }
 }
