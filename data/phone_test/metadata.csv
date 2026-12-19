@@ -1,0 +1,285 @@
+file,label,fruit_id,background,light,angle,cause,notes,pixel_md5
+tomato_001.jpg,tomato,tomato_A,dark background,indoor evening,above 60 deg,,pink 'strawberry' tomato variety,811e778f30764e02a0f3173f2a45d4c2
+tomato_002.jpg,tomato,tomato_A,dark background,indoor evening,top,,pink 'strawberry' tomato variety,dc7818434a0ed6457a1146a8f1e91ab4
+tomato_003.jpg,tomato,tomato_A,dark background,indoor evening,above 60 deg,,pink 'strawberry' tomato variety,624a14e2e628fe45a6bdb7180d2edc27
+tomato_004.jpg,tomato,tomato_B,dark background,indoor evening,above 60 deg,,pink 'strawberry' tomato variety,f657cdc1d38550b39456df9fb51893c0
+tomato_005.jpg,tomato,tomato_B,dark background,indoor evening,above 60 deg,,pink 'strawberry' tomato variety,c9f98d949e6f440541869dd37b786dd1
+tomato_006.jpg,tomato,tomato_B,dark background,indoor evening,top,,pink 'strawberry' tomato variety,1afb6ef121c37c5a9fc0829c3000deba
+tomato_007.jpg,tomato,tomato_C,dark background,indoor evening,above 60 deg,,pink 'strawberry' tomato variety,a72afe49403f223f1dd51c1266b64461
+tomato_008.jpg,tomato,tomato_C,dark background,indoor evening,top,,pink 'strawberry' tomato variety,e055cb986a37d921f48565ca336f4006
+tomato_009.jpg,tomato,tomato_C,dark background,flashlight,above 60 deg,,pink 'strawberry' tomato variety,bde0990e35f7a1437f611658b9c3f5f8
+tomato_010.jpg,tomato,tomato_C,dark background,flashlight,above 60 deg,,pink 'strawberry' tomato variety,b8cad8ab691a02d22dcec543efc8f70f
+tomato_011.jpg,tomato,tomato_C,dark background,flashlight,above 60 deg,,pink 'strawberry' tomato variety,5c7e490f12b3aea70984406491b6a6a8
+tomato_012.jpg,tomato,tomato_C,dark background,flashlight,top,,pink 'strawberry' tomato variety,02f0235ee0dd7c68ce0fee4fb6c4cc0e
+tomato_013.jpg,tomato,tomato_C,dark background,flashlight,above 60 deg,,pink 'strawberry' tomato variety,560d1cbe8cc2b04dccc4a86068f81a93
+tomato_014.jpg,tomato,tomato_B,dark background,flashlight,top,,pink 'strawberry' tomato variety,6b360681e1c2320487189172b61d466f
+tomato_015.jpg,tomato,tomato_B,dark background,flashlight,top,,pink 'strawberry' tomato variety,351c7d5ac47dfc1a4f2ca3ec14ee2e7c
+tomato_016.jpg,tomato,tomato_B,dark background,flashlight,above 60 deg,,pink 'strawberry' tomato variety,b96ef3ba38ebf1aaee5899c3a81961b4
+tomato_017.jpg,tomato,tomato_A,white background,indoor evening,top,,pink 'strawberry' tomato variety; slight blur,823d288d0e52898ef6734763682ed8eb
+tomato_018.jpg,tomato,tomato_A,white background,indoor evening,above 60 deg,,pink 'strawberry' tomato variety,ee1966193652a36dbe9e3783b1a99cd5
+tomato_019.jpg,tomato,tomato_A,white background,indoor evening,above 60 deg,,pink 'strawberry' tomato variety,8bc0f3af894ba56385a1e2f42ab9c98e
+tomato_020.jpg,tomato,tomato_A,white background,indoor evening,above 60 deg,,pink 'strawberry' tomato variety,31e00a31b77943ee056cedcc7d435600
+tomato_021.jpg,tomato,tomato_A,white background,indoor evening,top,,pink 'strawberry' tomato variety,f6eb8de821c229f6e8417e969a8dcb6a
+tomato_022.jpg,tomato,tomato_A,white background,indoor evening,above 60 deg,,pink 'strawberry' tomato variety,bd221bb6a370c0ffc1aa1855b07f2d49
+tomato_023.jpg,tomato,tomato_A,white background,flashlight,top,,pink 'strawberry' tomato variety,fdb7fa7c02ec6ba409ba2881743d2ae7
+tomato_024.jpg,tomato,tomato_A,white background,flashlight,above 60 deg,,pink 'strawberry' tomato variety,41a5d99f03e62e2dd516590df3e19f1f
+tomato_025.jpg,tomato,tomato_A,white background,flashlight,top,,pink 'strawberry' tomato variety,9fba07146593a2cfb63015be5d624822
+tomato_026.jpg,tomato,tomato_A,white background,flashlight,above 60 deg,,pink 'strawberry' tomato variety,abd418d5aa8a2303b2bf8b19d1e13591
+tomato_027.jpg,tomato,tomato_A,dark background,natural daylight,top,,pink 'strawberry' tomato variety,27dd40f7594a298d23366f27383f83a2
+tomato_028.jpg,tomato,tomato_A,dark background,natural daylight,above 60 deg,,pink 'strawberry' tomato variety,14073d9b69567e270616be02cad118da
+tomato_029.jpg,tomato,tomato_A,dark background,natural daylight,above 60 deg,,pink 'strawberry' tomato variety,3dc093b911def38f454ef65e54474874
+tomato_030.jpg,tomato,tomato_C,white background,natural daylight,top,,pink 'strawberry' tomato variety,e2b758d6a42ce335aa4990348683e8dd
+tomato_031.jpg,tomato,tomato_A,dark background,natural daylight,above 60 deg,,pink 'strawberry' tomato variety,922dd6e6152534b4deb7f63d4f3d09a4
+tomato_032.jpg,tomato,tomato_A,dark background,natural daylight,top,,pink 'strawberry' tomato variety,6c0f53191bf5fad570051946db0403f7
+tomato_033.jpg,tomato,tomato_C,white background,natural daylight,above 60 deg,,pink 'strawberry' tomato variety,b3770c8a6f76bc3eb993a356f68b364f
+tomato_034.jpg,tomato,tomato_C,white background,natural daylight,above 60 deg,,pink 'strawberry' tomato variety,0d1e611e53a2f744d765e9a1a69c48c6
+tomato_035.jpg,tomato,tomato_C,white background,natural daylight,top,,pink 'strawberry' tomato variety,bf0b81d9efa78292ae03e0e1c9a8addb
+persimmon_001.jpg,persimmon,persimmon_A,dark background,indoor evening,top,,Uzbek persimmon variety,bf429f178bcdb584ba50e99696e51777
+persimmon_002.jpg,persimmon,persimmon_A,dark background,indoor evening,above 60 deg,,Uzbek persimmon variety,f7dd8bfa816086dcee8459f513b8b320
+persimmon_003.jpg,persimmon,persimmon_A,dark background,indoor evening,above 60 deg,,Uzbek persimmon variety,3472cd713380bb2d5f50a0e52ecc5982
+persimmon_004.jpg,persimmon,persimmon_A,dark background,indoor evening,above 60 deg,,Uzbek persimmon variety,feb1bc7701adcb6794a3bb677b401aac
+persimmon_005.jpg,persimmon,persimmon_B,dark background,indoor evening,top,,Uzbek persimmon variety,927c54c7709f9c26c723d3d1fc31ee6d
+persimmon_006.jpg,persimmon,persimmon_B,dark background,indoor evening,top,,Uzbek persimmon variety,2043c3e4304ce4122f34975efe3e3eb3
+persimmon_007.jpg,persimmon,persimmon_B,dark background,indoor evening,above 60 deg,,Uzbek persimmon variety; other orange fruit blurred in background,80ba5e60cd4ced2c871b370b724f2114
+persimmon_008.jpg,persimmon,persimmon_B,dark background,indoor evening,above 60 deg,,Uzbek persimmon variety,04c5a0b129c7ada7ff57c6d4a2c558e9
+persimmon_009.jpg,persimmon,persimmon_B,dark background,indoor evening,above 60 deg,,Uzbek persimmon variety,cd3b36c3773403a8d7cdba3c19fadbb3
+persimmon_010.jpg,persimmon,persimmon_B,dark background,flashlight,above 60 deg,,Uzbek persimmon variety,47b27506a0d343dc956856eaea9b54f6
+persimmon_011.jpg,persimmon,persimmon_B,dark background,flashlight,top,,Uzbek persimmon variety,08196903ec52bb28cc297c1abbbde685
+persimmon_012.jpg,persimmon,persimmon_B,dark background,flashlight,above 60 deg,,Uzbek persimmon variety,9898bbb10bf852522bbc6dca2b328a6d
+persimmon_013.jpg,persimmon,persimmon_B,dark background,flashlight,above 60 deg,,Uzbek persimmon variety; other orange fruit blurred in background,5833b46d515ec0e6b38a833f929f1d8c
+persimmon_014.jpg,persimmon,persimmon_B,dark background,flashlight,top,,Uzbek persimmon variety,1daec30fca9b2a7325894a093840fdb1
+persimmon_015.jpg,persimmon,persimmon_A,dark background,flashlight,top,,Uzbek persimmon variety,b0bd5299e44596dda737fb88f20cd2e5
+persimmon_016.jpg,persimmon,persimmon_A,dark background,flashlight,above 60 deg,,Uzbek persimmon variety,cfceaf2e5f8b7b56f4398dbdbe52a6a8
+persimmon_017.jpg,persimmon,persimmon_A,dark background,flashlight,above 60 deg,,Uzbek persimmon variety,40d1721abf2fe1186c66c6d36174930d
+persimmon_018.jpg,persimmon,persimmon_A,dark background,flashlight,above 60 deg,,Uzbek persimmon variety,c0d1e7ec3f6685125d809fa7ce80a56b
+persimmon_019.jpg,persimmon,persimmon_A,dark background,flashlight,above 60 deg,,Uzbek persimmon variety,85ca7e5ecd08ac523caa7637b0a08288
+persimmon_020.jpg,persimmon,persimmon_A,dark background,flashlight,above 60 deg,,Uzbek persimmon variety; other orange fruit blurred in background,4c39f1bcbb7d1c1b7488cffc67d3befb
+persimmon_021.jpg,persimmon,persimmon_B,white background,flashlight,top,,Uzbek persimmon variety,a1efcc6065ea033ea5619bd5168d3954
+persimmon_022.jpg,persimmon,persimmon_B,white background,flashlight,above 60 deg,,Uzbek persimmon variety,06e43d8391d7a3860856d4a9bd3f7e2f
+persimmon_023.jpg,persimmon,persimmon_B,white background,flashlight,above 60 deg,,Uzbek persimmon variety,113eaf19d7e1e70006bf1a91b0dc9523
+persimmon_024.jpg,persimmon,persimmon_B,white background,flashlight,above 60 deg,,Uzbek persimmon variety,e5adf56dcc58308c7961fc0b7b96e36e
+persimmon_025.jpg,persimmon,persimmon_B,white background,flashlight,above 60 deg,,Uzbek persimmon variety,cfffd9c248e60868ec1a1a42774fc0ac
+persimmon_026.jpg,persimmon,persimmon_A,white background,indoor evening,above 60 deg,,Uzbek persimmon variety,c7affc4d77cd522629ed3b19de327b46
+persimmon_027.jpg,persimmon,persimmon_A,white background,indoor evening,top,,Uzbek persimmon variety,9e653ee5d46c78896c96c58ce87ffe55
+persimmon_028.jpg,persimmon,persimmon_A,white background,indoor evening,above 60 deg,,Uzbek persimmon variety; other orange fruit blurred in background,b9d3e06b2e05b9ee305215ea316d81d0
+persimmon_029.jpg,persimmon,persimmon_A,white background,indoor evening,above 60 deg,,Uzbek persimmon variety,8de7fba6835b29d6db00d93594648069
+persimmon_030.jpg,persimmon,persimmon_A,white background,indoor evening,above 60 deg,,Uzbek persimmon variety,29f224ede0c5767bb1faf003bf80ffea
+persimmon_031.jpg,persimmon,persimmon_A,dark background,natural daylight,top,,Uzbek persimmon variety,edafd75e0a24bef0f282520c4c89df5b
+persimmon_032.jpg,persimmon,persimmon_A,dark background,natural daylight,above 60 deg,,Uzbek persimmon variety,ecefdd666579efc0626dcdd5f11d531a
+persimmon_033.jpg,persimmon,persimmon_A,dark background,natural daylight,above 60 deg,,Uzbek persimmon variety,4f739532030fd5ef78168c3d41366113
+persimmon_034.jpg,persimmon,persimmon_B,white background,natural daylight,top,,Uzbek persimmon variety,2631add6c846beec1053e322e6415d84
+persimmon_035.jpg,persimmon,persimmon_A,dark background,natural daylight,top,,Uzbek persimmon variety,1596c9f009721521f3260d28053d9763
+persimmon_036.jpg,persimmon,persimmon_A,dark background,natural daylight,top,,Uzbek persimmon variety,8e07241b5711bcab5cd0e486f014c10d
+persimmon_037.jpg,persimmon,persimmon_B,white background,natural daylight,above 60 deg,,Uzbek persimmon variety,8db5efc148ce587d352651b88a81d24a
+persimmon_038.jpg,persimmon,persimmon_A,in palm,natural daylight,top,,Uzbek persimmon variety,e23353196b58f1940767727f94958ba2
+persimmon_039.jpg,persimmon,persimmon_B,white background,natural daylight,top,,Uzbek persimmon variety,2062aafdf4ee4e7f5dcd170eecd08d51
+persimmon_040.jpg,persimmon,persimmon_B,white background,natural daylight,above 60 deg,,Uzbek persimmon variety,49651f5389f534674af0b5d69e2305fe
+persimmon_041.jpg,persimmon,persimmon_A,in palm,indoor evening,top,,Uzbek persimmon variety,07fadb78c35bbd8049608ee9927f9a02
+persimmon_042.jpg,persimmon,persimmon_A,in palm,indoor evening,top,,Uzbek persimmon variety,8cd8b779f7b5843c13d75dd715a1cbb7
+persimmon_043.jpg,persimmon,persimmon_A,in palm,indoor evening,above 60 deg,,Uzbek persimmon variety,a3d4bff48fb391bf24b24e4a6c7e300f
+lemon_001.jpg,lemon,lemon_A,white background,indoor evening,top,,South African lemon; deep yellow-orange peel (look-alike to orange),6356025b37cda094d4fe5f9ac9da3f25
+lemon_002.jpg,lemon,lemon_A,white background,indoor evening,above 60 deg,,South African lemon; deep yellow-orange peel (look-alike to orange),1a3e1f757b357abc3ebad81320a276d7
+lemon_003.jpg,lemon,lemon_A,white background,indoor evening,top,,South African lemon; deep yellow-orange peel (look-alike to orange),0fd578818dee1cd7e2221daa9f5ad39c
+lemon_004.jpg,lemon,lemon_A,white background,indoor evening,above 60 deg,,South African lemon; deep yellow-orange peel (look-alike to orange),a91114282f6b9825ba9d5677b29c9f73
+lemon_005.jpg,lemon,lemon_A,white background,flashlight,above 60 deg,,South African lemon; deep yellow-orange peel (look-alike to orange),fd7cf7b796b9e868307f9e494479c887
+lemon_006.jpg,lemon,lemon_A,white background,indoor evening,top,,South African lemon; deep yellow-orange peel (look-alike to orange),f9bd8f4ec17ae4ba067f39420a65f90c
+lemon_007.jpg,lemon,lemon_A,white background,flashlight,top,,South African lemon; deep yellow-orange peel (look-alike to orange),f93c5fbd0c1c088b2cc1af7f6f9d8d2c
+lemon_008.jpg,lemon,lemon_A,white background,flashlight,above 60 deg,,South African lemon; deep yellow-orange peel (look-alike to orange),892d797ac887b86b7427dd7d9276d11b
+lemon_009.jpg,lemon,lemon_A,white background,flashlight,above 60 deg,,South African lemon; deep yellow-orange peel (look-alike to orange),7c77a67ed4d4671c1808dd5e2cfb944e
+lemon_010.jpg,lemon,lemon_A,white background,flashlight,above 60 deg,,South African lemon; deep yellow-orange peel (look-alike to orange),1eac76d74e56892451e2e79f8d552921
+lemon_011.jpg,lemon,lemon_B,in palm,flashlight,top,,South African lemon; deep yellow-orange peel (look-alike to orange),626619680a5555a11fc37321979540e5
+lemon_012.jpg,lemon,lemon_B,in palm,flashlight,above 60 deg,,South African lemon; deep yellow-orange peel (look-alike to orange),34049c04b6b5dc871b4170e4f1c7977e
+lemon_013.jpg,lemon,lemon_B,in palm,flashlight,top,,South African lemon; deep yellow-orange peel (look-alike to orange),67631aa1e5f453b22c8c6710f30c5916
+lemon_014.jpg,lemon,lemon_B,in palm,indoor evening,top,,South African lemon; deep yellow-orange peel (look-alike to orange),272c5806640b8adaca450abb60e4f244
+lemon_015.jpg,lemon,lemon_B,in palm,indoor evening,top,,South African lemon; deep yellow-orange peel (look-alike to orange),1f09ab55c8eef5c82445460353d17b55
+lemon_016.jpg,lemon,lemon_B,in palm,indoor evening,top,,South African lemon; deep yellow-orange peel (look-alike to orange),bf577f7d7b8c0cb031cc9f627ee48439
+lemon_017.jpg,lemon,lemon_B,dark background,indoor evening,above 60 deg,,South African lemon; deep yellow-orange peel (look-alike to orange),f17456bd5d4536fcdd76ca3f28c6bab1
+lemon_018.jpg,lemon,lemon_B,dark background,indoor evening,top,,South African lemon; deep yellow-orange peel (look-alike to orange),6b09ba24d3fde72c1fd4b218cbb91d91
+lemon_019.jpg,lemon,lemon_B,dark background,indoor evening,above 60 deg,,South African lemon; deep yellow-orange peel (look-alike to orange),b4b981f9e798365d7c43dae2bebef2f7
+lemon_020.jpg,lemon,lemon_B,dark background,indoor evening,above 60 deg,,South African lemon; deep yellow-orange peel (look-alike to orange) near-duplicate of lemon_017.jpg,0862c0e8861523a44859d4f304fadaf8
+lemon_021.jpg,lemon,lemon_B,dark background,indoor evening,above 60 deg,,South African lemon; deep yellow-orange peel (look-alike to orange),0906c888b776e4f18be9c496275f57f0
+lemon_022.jpg,lemon,lemon_B,dark background,indoor evening,above 60 deg,,South African lemon; deep yellow-orange peel (look-alike to orange),4ffb8d8bdb7909db78a84dd178caa5c0
+lemon_023.jpg,lemon,lemon_B,dark background,indoor evening,above 60 deg,,South African lemon; deep yellow-orange peel (look-alike to orange),1538b8b7198da15d3fd9a2085b033b45
+lemon_024.jpg,lemon,lemon_B,in palm,flashlight,top,,South African lemon; deep yellow-orange peel (look-alike to orange),6d4e5cf12ef04f92a1c661aab8c38b55
+lemon_025.jpg,lemon,lemon_B,dark background,flashlight,above 60 deg,,South African lemon; deep yellow-orange peel (look-alike to orange),1fc2b4874bade6c07d580f5e87310b99
+lemon_026.jpg,lemon,lemon_B,dark background,flashlight,above 60 deg,,South African lemon; deep yellow-orange peel (look-alike to orange),14988dcd9a33b2f4e5717d22c4a5e02f
+lemon_027.jpg,lemon,lemon_B,dark background,flashlight,top,,South African lemon; deep yellow-orange peel (look-alike to orange),e2a0f6eabb527746dd745a9edc4e91ef
+lemon_028.jpg,lemon,lemon_A,white background,natural daylight,top,,South African lemon; deep yellow-orange peel (look-alike to orange),1979db5442eb9a467b3184a3d6410012
+lemon_029.jpg,lemon,lemon_A,white background,natural daylight,above 60 deg,,South African lemon; deep yellow-orange peel (look-alike to orange),4d1866a998addb9c33a330df92078897
+lemon_030.jpg,lemon,lemon_A,white background,natural daylight,top,,South African lemon; deep yellow-orange peel (look-alike to orange),98ff86e069f23575f9ec81fe608e0cc8
+lemon_031.jpg,lemon,lemon_A,in palm,natural daylight,above 60 deg,,South African lemon; deep yellow-orange peel (look-alike to orange),189b49e5e37a9fdb2c95171123017f66
+lemon_032.jpg,lemon,lemon_A,white background,natural daylight,top,,South African lemon; deep yellow-orange peel (look-alike to orange),59df288f2c70f9f645ceb3b108e929c1
+lemon_033.jpg,lemon,lemon_B,dark background,natural daylight,top,,South African lemon; deep yellow-orange peel (look-alike to orange),eb730398ec6beb9a5a69d7df11a519e0
+lemon_034.jpg,lemon,lemon_B,dark background,natural daylight,top,,South African lemon; deep yellow-orange peel (look-alike to orange),f412aea3935be9c689eb723d89a32f9f
+lemon_035.jpg,lemon,lemon_B,dark background,natural daylight,top,,South African lemon; deep yellow-orange peel (look-alike to orange),b6c658e1cb01e81a9b8fd462e61b31e8
+lemon_036.jpg,lemon,lemon_B,dark background,natural daylight,top,,South African lemon; deep yellow-orange peel (look-alike to orange),66b9f706006183909fab7f3b1b119b1c
+lemon_037.jpg,lemon,lemon_B,in palm,natural daylight,above 60 deg,,South African lemon; deep yellow-orange peel (look-alike to orange),11ffaa1de8bce2052dc3d0dd769acfeb
+pomegranate_001.jpg,pomegranate,pomegranate_A,dark background,indoor evening,top,,Turkish pomegranate,2e588c250aad23fe2d4c2b760f9b09b4
+pomegranate_002.jpg,pomegranate,pomegranate_A,dark background,indoor evening,above 60 deg,,Turkish pomegranate; other fruit blurred in background,d26d734fa4256529f9072934c11a844e
+pomegranate_003.jpg,pomegranate,pomegranate_A,dark background,indoor evening,above 60 deg,,Turkish pomegranate,1582d64ae433649b55329b25d957a039
+pomegranate_004.jpg,pomegranate,pomegranate_A,dark background,indoor evening,above 60 deg,,Turkish pomegranate,50a7297e21035090e21620ad69254310
+pomegranate_005.jpg,pomegranate,pomegranate_A,dark background,indoor evening,above 60 deg,,Turkish pomegranate; other fruit blurred in background,73f363d7abb3aec1e1f57aa08f997c0c
+pomegranate_006.jpg,pomegranate,pomegranate_A,in palm,indoor evening,top,,Turkish pomegranate,0d0e5015e80ceb266a8d2435827b827d
+pomegranate_007.jpg,pomegranate,pomegranate_A,in palm,indoor evening,above 60 deg,,Turkish pomegranate,f4ef63861461bdcce90041be5b9ad252
+pomegranate_008.jpg,pomegranate,pomegranate_A,in palm,indoor evening,above 60 deg,,Turkish pomegranate,4d29bcf0b08c7fc3f0c8d26d8b92ce7e
+pomegranate_009.jpg,pomegranate,pomegranate_A,in palm,flashlight,top,,Turkish pomegranate,c2539cb5855bca98b884b7a1282cf01b
+pomegranate_010.jpg,pomegranate,pomegranate_A,in palm,flashlight,above 60 deg,,Turkish pomegranate,773d73c57a329a897f91fe36cb277eb9
+pomegranate_011.jpg,pomegranate,pomegranate_A,dark background,flashlight,top,,Turkish pomegranate,d6a01d1b33d68feec7ae166b8e2f02e0
+pomegranate_012.jpg,pomegranate,pomegranate_A,in palm,flashlight,above 60 deg,,Turkish pomegranate,8bf34d37a00b59b993bcefd694965bea
+pomegranate_013.jpg,pomegranate,pomegranate_A,dark background,flashlight,above 60 deg,,Turkish pomegranate; other fruit blurred in background,9148db7c60edc0f2ba93a1602ba18df9
+pomegranate_014.jpg,pomegranate,pomegranate_A,white background,flashlight,top,,Turkish pomegranate,1b75a22302698d50c8191e4b7b720304
+pomegranate_015.jpg,pomegranate,pomegranate_A,white background,flashlight,top,,Turkish pomegranate,73629b18ab1cc7186f994ec2246025e9
+pomegranate_016.jpg,pomegranate,pomegranate_A,white background,flashlight,above 60 deg,,Turkish pomegranate,bd69d3762a80acaa8a0e331e69793840
+pomegranate_017.jpg,pomegranate,pomegranate_A,white background,indoor evening,above 60 deg,,Turkish pomegranate; blank white sticker on fruit,988012cf2869232622214b3fc1ad3c50
+pomegranate_018.jpg,pomegranate,pomegranate_A,white background,flashlight,above 60 deg,,Turkish pomegranate; other fruit blurred in background,f083f5e2a1cee7bae8acf1e4ce1ecca9
+pomegranate_019.jpg,pomegranate,pomegranate_A,white background,indoor evening,top,,Turkish pomegranate,75bd9d41b89ba10238b0f531283c8e5a
+pomegranate_020.jpg,pomegranate,pomegranate_A,white background,indoor evening,above 60 deg,,Turkish pomegranate; other fruit blurred in background,824abf76b3943f2a46ef51291dd61e62
+pomegranate_021.jpg,pomegranate,pomegranate_A,white background,indoor evening,above 60 deg,,Turkish pomegranate,ada5fbef56e437a16bff4e94eb8459de
+pomegranate_022.jpg,pomegranate,pomegranate_A,white background,indoor evening,above 60 deg,,Turkish pomegranate,92d5fdbdbd9cdf3e1dde879fd4ac8e93
+pomegranate_023.jpg,pomegranate,pomegranate_A,dark background,natural daylight,top,,Turkish pomegranate; white sticker on fruit,de86c65f0b1f6f8b2dd1d9b538f807b6
+pomegranate_024.jpg,pomegranate,pomegranate_A,dark background,natural daylight,top,,Turkish pomegranate; white sticker on fruit,01ca49e60b8d150889aaa75aaa3c3ecb
+pomegranate_025.jpg,pomegranate,pomegranate_A,dark background,natural daylight,above 60 deg,,Turkish pomegranate; white sticker on fruit,8ec150c16aaa95f9887d202a3007edfe
+pomegranate_026.jpg,pomegranate,pomegranate_A,dark background,natural daylight,above 60 deg,,Turkish pomegranate,006944e00151a9a553b467f3133c3929
+pomegranate_027.jpg,pomegranate,pomegranate_A,in palm,natural daylight,above 60 deg,,Turkish pomegranate,b834f5aae2adb4880404ba6c40170dc3
+pomegranate_028.jpg,pomegranate,pomegranate_A,white background,natural daylight,above 60 deg,,Turkish pomegranate,b7a0c53d5a76b1283ba2cc316bdbdf50
+pomegranate_029.jpg,pomegranate,pomegranate_A,white background,natural daylight,top,,Turkish pomegranate,4047823c14c7512132e343957cc137ab
+pomegranate_030.jpg,pomegranate,pomegranate_A,white background,natural daylight,top,,Turkish pomegranate; other fruit blurred in background,6a94fde3554e5a777db956da3af54bef
+pomegranate_031.jpg,pomegranate,pomegranate_A,in palm,natural daylight,above 60 deg,,Turkish pomegranate,d06f943861654ad8c7881e795eaf509a
+pomegranate_032.jpg,pomegranate,pomegranate_A,white background,natural daylight,above 60 deg,,Turkish pomegranate,da67d2e422188e850b812656e8cab602
+orange_001.jpg,orange,orange_A,in palm,flashlight,top,,Egyptian orange,921426ffae74dc8bc9191bad49b1211b
+orange_002.jpg,orange,orange_A,in palm,flashlight,above 60 deg,,Egyptian orange,55fa9616d8044b2ee637df77495df493
+orange_003.jpg,orange,orange_A,in palm,flashlight,top,,Egyptian orange,c6e443ffdc31f4c5d40fa201d99c17a3
+orange_004.jpg,orange,orange_A,white background,flashlight,above 60 deg,,Egyptian orange,2253bd3cc71099e82a07633f64b9f23b
+orange_005.jpg,orange,orange_A,white background,flashlight,above 60 deg,,Egyptian orange,43200e02202140cd5029b02bfd12a17b
+orange_006.jpg,orange,orange_A,white background,flashlight,above 60 deg,,Egyptian orange,8786fb1a92f35ce850a07439393c485c
+orange_007.jpg,orange,orange_A,white background,flashlight,above 60 deg,,Egyptian orange; other fruit blurred in background,e790db1d57bb15cf69709f49474184aa
+orange_008.jpg,orange,orange_A,in palm,flashlight,top,,Egyptian orange,2d2037a78471f26fa1d174a2704e8fd6
+orange_009.jpg,orange,orange_A,white background,flashlight,above 60 deg,,Egyptian orange,e6c6ceb616b8c408f9b55e004ba02742
+orange_010.jpg,orange,orange_A,dark background,flashlight,top,,Egyptian orange,6c9f01e137880407d033d17542983ca1
+orange_011.jpg,orange,orange_A,in palm,flashlight,top,,Egyptian orange,da9e89f5e4836e140a2934b69ae8721d
+orange_012.jpg,orange,orange_A,dark background,flashlight,above 60 deg,,Egyptian orange,573cf1b929252ddde6da6b3e7fe903a8
+orange_013.jpg,orange,orange_A,dark background,flashlight,above 60 deg,,Egyptian orange; other fruit blurred in background,c1fa00e7590ed94a652acc581f23840e
+orange_014.jpg,orange,orange_A,dark background,flashlight,above 60 deg,,Egyptian orange,231fe20d6d032bbaefc113b5844d39c9
+orange_015.jpg,orange,orange_A,dark background,flashlight,top,,Egyptian orange; other fruit blurred in background,66055284029f93357e3fde41ea827d05
+orange_016.jpg,orange,orange_A,dark background,flashlight,top,,Egyptian orange,2ee15063df04f2250ee3642630c30f50
+orange_017.jpg,orange,orange_A,dark background,indoor evening,top,,Egyptian orange,404bff9b5bf89112cdcc2003230c0522
+orange_018.jpg,orange,orange_A,dark background,indoor evening,above 60 deg,,Egyptian orange,2f5900e1d885e62b208959f10f10baf9
+orange_019.jpg,orange,orange_A,dark background,indoor evening,above 60 deg,,Egyptian orange,38473a7a71f80f8d119f032160429aaa
+orange_020.jpg,orange,orange_A,dark background,indoor evening,above 60 deg,,Egyptian orange; other fruit blurred in background,02bfb32e1c8c3e2ffbf9c2cb9f2a8b98
+orange_021.jpg,orange,orange_A,white background,natural daylight,top,,Egyptian orange,515b6d83ad619fface3b4b009e5070a8
+orange_022.jpg,orange,orange_A,white background,natural daylight,top,,Egyptian orange,1d884c3a8a38d4899a8258277e8dcb4d
+orange_023.jpg,orange,orange_A,white background,natural daylight,above 60 deg,,Egyptian orange,8dca56cd5111c54ab331fab657141f6d
+orange_024.jpg,orange,orange_A,white background,natural daylight,top,,Egyptian orange,31b9b541826b471aecaba1a033344071
+orange_025.jpg,orange,orange_A,dark background,natural daylight,above 60 deg,,Egyptian orange,3ceef9e35f1f403f27a7c65a458c3d9c
+orange_026.jpg,orange,orange_A,dark background,natural daylight,top,,Egyptian orange,0172386d8654af4766c726c5e70b143f
+orange_027.jpg,orange,orange_A,dark background,natural daylight,above 60 deg,,Egyptian orange,0ed2e32d341584baf5684975a06cd956
+orange_028.jpg,orange,orange_A,dark background,natural daylight,above 60 deg,,Egyptian orange,eb769346d96478c473ad1a4869c9c215
+orange_029.jpg,orange,orange_A,in palm,natural daylight,top,,Egyptian orange,277139ea1d2d1b03076733eaeb4c27da
+mandarin_001.jpg,mandarin,mandarin_A,in palm,flashlight,top,,South African mandarin,092685d706146def4d815c8b2119acb6
+mandarin_002.jpg,mandarin,mandarin_A,in palm,flashlight,top,,South African mandarin,406932dd59e1fbf73a5673277b59f381
+mandarin_003.jpg,mandarin,mandarin_A,in palm,flashlight,above 60 deg,,South African mandarin,5516cd3c5ab36b4830858337321ae4f8
+mandarin_004.jpg,mandarin,mandarin_A,dark background,flashlight,top,,South African mandarin,a31271624351947c5987e7261a2ee1ef
+mandarin_005.jpg,mandarin,mandarin_A,dark background,flashlight,top,,South African mandarin,2b52c32cd2ef4db9ad8582836d2cfcea
+mandarin_006.jpg,mandarin,mandarin_A,dark background,flashlight,above 60 deg,,South African mandarin,64e07efd195c0861d7f9ad2f07571334
+mandarin_007.jpg,mandarin,mandarin_A,dark background,flashlight,above 60 deg,,South African mandarin,0ac190ac8c87116dd876424b68f2d72d
+mandarin_008.jpg,mandarin,mandarin_A,dark background,flashlight,above 60 deg,,South African mandarin; other fruit blurred in background,a2f14db316ebca1e65f6ea62cbea08f5
+mandarin_009.jpg,mandarin,mandarin_A,in palm,flashlight,above 60 deg,,South African mandarin,53052123a502b802cb30de6d6557d390
+mandarin_010.jpg,mandarin,mandarin_A,in palm,flashlight,above 60 deg,,South African mandarin,e1eeaf97b24d2353a75ebec5e37ceb23
+mandarin_011.jpg,mandarin,mandarin_A,white background,flashlight,above 60 deg,,South African mandarin,9daea30596f3e58da3fa48b7ddfaad53
+mandarin_012.jpg,mandarin,mandarin_A,white background,flashlight,top,,South African mandarin,901eeca462b36e6052ece07d7a35d9f8
+mandarin_013.jpg,mandarin,mandarin_A,white background,flashlight,above 60 deg,,South African mandarin,d5bd6438877f65d7f3203ef3a5898684
+mandarin_014.jpg,mandarin,mandarin_A,white background,flashlight,above 60 deg,,South African mandarin,ab5ef123cf7c92ce4b522138f17d881b
+mandarin_015.jpg,mandarin,mandarin_A,white background,indoor evening,top,,South African mandarin,56e986df64f22af382dbee831bc18272
+mandarin_016.jpg,mandarin,mandarin_A,white background,indoor evening,top,,South African mandarin,8d3ac8868ac0c61d8853a7b167fadcf3
+mandarin_017.jpg,mandarin,mandarin_A,white background,indoor evening,above 60 deg,,South African mandarin,6ad3a31df83cd319412c38a322dbdcda
+mandarin_018.jpg,mandarin,mandarin_A,white background,indoor evening,above 60 deg,,South African mandarin,0a6590b134c09e793ecf99ce910f33c6
+mandarin_019.jpg,mandarin,mandarin_A,white background,indoor evening,top,,South African mandarin,95bc81c6d61668f0a0fb5d444fe7c2b3
+mandarin_020.jpg,mandarin,mandarin_A,dark background,indoor evening,top,,South African mandarin,8a83d65234afbf06c0ed9d9cdc126b33
+mandarin_021.jpg,mandarin,mandarin_A,dark background,indoor evening,above 60 deg,,South African mandarin,2b73a5b8c19627b91535b9dc66fb312b
+mandarin_022.jpg,mandarin,mandarin_A,in palm,indoor evening,top,,South African mandarin,7315fbf8a6c048d40fe69f76b840f325
+mandarin_023.jpg,mandarin,mandarin_A,in palm,indoor evening,top,,South African mandarin,63b33761d9b542903c2e104e60534ae0
+mandarin_024.jpg,mandarin,mandarin_A,in palm,natural daylight,top,,South African mandarin,9047be1630f42dc87b1241c285ac2281
+mandarin_025.jpg,mandarin,mandarin_A,dark background,natural daylight,top,,South African mandarin,d107a5e3b614f8af62b3f1145bfc919e
+mandarin_026.jpg,mandarin,mandarin_A,in palm,natural daylight,top,,South African mandarin,073cef89e4c3622f69f569301d641f41
+mandarin_027.jpg,mandarin,mandarin_A,dark background,natural daylight,above 60 deg,,South African mandarin,8d427d2a75f03239ae4f3b44e97dad82
+mandarin_028.jpg,mandarin,mandarin_A,dark background,natural daylight,above 60 deg,,South African mandarin,f9ec409a0191619ce6188f8463805d74
+mandarin_029.jpg,mandarin,mandarin_A,dark background,natural daylight,top,,South African mandarin,2ff5980088894f972c10475fec3a66ec
+mandarin_030.jpg,mandarin,mandarin_B,white background,natural daylight,above 60 deg,,South African mandarin,554cce7a5b19aac09eaec10b8244df2a
+mandarin_031.jpg,mandarin,mandarin_B,white background,natural daylight,top,,South African mandarin,e264aa5847fa5653e302ac2b5b16438e
+mandarin_032.jpg,mandarin,mandarin_B,white background,natural daylight,above 60 deg,,South African mandarin,398e0c78030f8691718d25d405073c20
+mandarin_033.jpg,mandarin,mandarin_B,white background,natural daylight,above 60 deg,,South African mandarin,c09c0b13423b0901097a47eaa9c28e0d
+mandarin_034.jpg,mandarin,mandarin_B,in palm,natural daylight,top,,South African mandarin,5fdf80db19f9317689dfb3123da2ac49
+mandarin_035.jpg,mandarin,mandarin_B,in palm,natural daylight,top,,South African mandarin,02cf9e45599d7896b3654ac8986c6502
+apple_green_001.jpg,apple_green,apple_green_A,in palm,flashlight,top,,Granny Smith apple,389fc3eca1c4a27d5c5b27236461aa18
+apple_green_002.jpg,apple_green,apple_green_A,in palm,flashlight,top,,Granny Smith apple,6123e13dbd8bcc13bfabca5a9fc0031b
+apple_green_003.jpg,apple_green,apple_green_A,in palm,flashlight,above 60 deg,,Granny Smith apple,6a74e4f8babd0e54ce68965da045081f
+apple_green_004.jpg,apple_green,apple_green_A,dark background,flashlight,top,,Granny Smith apple,dfe31c7ea192dca86f03cb8a2b3ac7ad
+apple_green_005.jpg,apple_green,apple_green_A,dark background,flashlight,above 60 deg,,Granny Smith apple,b848989fcd5348b40a70058a9e800a1d
+apple_green_006.jpg,apple_green,apple_green_A,dark background,flashlight,above 60 deg,,Granny Smith apple,fe0878225247e6d6fc02546a6684dcd9
+apple_green_007.jpg,apple_green,apple_green_A,dark background,flashlight,above 60 deg,,Granny Smith apple; other fruit blurred in background,568a44ca527216a13426196acdedb7b5
+apple_green_008.jpg,apple_green,apple_green_A,dark background,flashlight,above 60 deg,,Granny Smith apple; other fruit blurred in background,35c619aa6cec7fd42a2faa0922dc43f4
+apple_green_009.jpg,apple_green,apple_green_A,white background,flashlight,above 60 deg,,Granny Smith apple,d658ba4e583d6c1fb9acfb1a36e3fe98
+apple_green_010.jpg,apple_green,apple_green_A,white background,flashlight,top,,Granny Smith apple,aded507dbcad2b1a7e89b7c483478b50
+apple_green_011.jpg,apple_green,apple_green_A,white background,flashlight,above 60 deg,,Granny Smith apple,b14d2fe2471de1884a83e86beae5d52b
+apple_green_012.jpg,apple_green,apple_green_A,white background,flashlight,top,,Granny Smith apple,009334c983af28b1e9d0dd1cc8ca388f
+apple_green_013.jpg,apple_green,apple_green_A,white background,flashlight,above 60 deg,,Granny Smith apple,1e67d4e954f2e5eb410c1ed2f42d7a96
+apple_green_014.jpg,apple_green,apple_green_B,in palm,indoor evening,top,,Granny Smith apple,075749751740d92c1753ec2f24d05170
+apple_green_015.jpg,apple_green,apple_green_B,white background,indoor evening,top,,Granny Smith apple,9d1730cfa4e5d0180dec93339cd23b6a
+apple_green_016.jpg,apple_green,apple_green_B,white background,indoor evening,top,,Granny Smith apple,001e26c98abc83643bdfdaee195163ac
+apple_green_017.jpg,apple_green,apple_green_B,white background,indoor evening,above 60 deg,,Granny Smith apple,0889f9f06e31db62ad32ae974ed79e64
+apple_green_018.jpg,apple_green,apple_green_B,white background,indoor evening,top,,Granny Smith apple,641a7f64f94f0e49100355118a999299
+apple_green_019.jpg,apple_green,apple_green_B,white background,indoor evening,above 60 deg,,Granny Smith apple,b22db8de0cf1b234da12e0cab562b9ac
+apple_green_020.jpg,apple_green,apple_green_B,in palm,indoor evening,top,,Granny Smith apple,d863d26d6673ccb0b0283ece9b019bf8
+apple_green_021.jpg,apple_green,apple_green_B,dark background,indoor evening,top,,Granny Smith apple,2d346f3bf315a7097429b936402611a9
+apple_green_022.jpg,apple_green,apple_green_B,dark background,indoor evening,top,,Granny Smith apple,3170516b33b6757ddc64fcae7e98844f
+apple_green_023.jpg,apple_green,apple_green_B,dark background,indoor evening,above 60 deg,,Granny Smith apple,85b05c74a74b1d89c18b66bf42139522
+apple_green_024.jpg,apple_green,apple_green_B,dark background,indoor evening,above 60 deg,,Granny Smith apple,ac39cd540675a87b78b4bc25abaf6b2c
+apple_green_025.jpg,apple_green,apple_green_B,dark background,indoor evening,top,,Granny Smith apple,c0f39766aa41612433ef946308574bf6
+apple_green_026.jpg,apple_green,apple_green_D,dark background,natural daylight,top,,Granny Smith apple,f8152194bc8d26cc73aab7adcada155b
+apple_green_027.jpg,apple_green,apple_green_D,dark background,natural daylight,above 60 deg,,Granny Smith apple,327cd77dd108d416c9182de702fe4add
+apple_green_028.jpg,apple_green,apple_green_D,dark background,natural daylight,above 60 deg,,Granny Smith apple,f666ce86482afbdb5f2cad6858ea91a9
+apple_green_029.jpg,apple_green,apple_green_D,dark background,natural daylight,top,,Granny Smith apple,2d9ad5326c6ae94e7d884d024ac3d66a
+apple_green_030.jpg,apple_green,apple_green_D,in palm,natural daylight,top,,Granny Smith apple,57269f72314947709ca4b92a67dac543
+apple_green_031.jpg,apple_green,apple_green_D,in palm,natural daylight,top,,Granny Smith apple,fc0ce6ae5e9649d7264958b6ddbf4180
+apple_green_032.jpg,apple_green,apple_green_C,white background,natural daylight,top,,Granny Smith apple,7429f4e0cae127bf8fc33880477773be
+apple_green_033.jpg,apple_green,apple_green_C,white background,natural daylight,top,,Granny Smith apple,bfb433489e3ce1db5b06a014bf836a19
+apple_green_034.jpg,apple_green,apple_green_C,white background,natural daylight,above 60 deg,,Granny Smith apple,a1f76b0ce03e75d204091c44affb6971
+apple_green_035.jpg,apple_green,apple_green_C,in palm,natural daylight,above 60 deg,,Granny Smith apple,e8a405f8c51ab09102b234d7e6a63ab0
+apple_red_001.jpg,apple_red,apple_red_A,in palm,flashlight,above 60 deg,,American red apple,d37b8e972914c2d6f649ea469367cdf6
+apple_red_002.jpg,apple_red,apple_red_A,in palm,flashlight,above 60 deg,,American red apple near-duplicate of apple_red_001.jpg,ec7aaeded4f82995c84832b8333d51c2
+apple_red_003.jpg,apple_red,apple_red_A,dark background,flashlight,top,,American red apple,e5c096511210971713b420043808ec27
+apple_red_004.jpg,apple_red,apple_red_A,dark background,flashlight,above 60 deg,,American red apple,005dd269748f1259f196ed0b6583fbfe
+apple_red_005.jpg,apple_red,apple_red_A,dark background,flashlight,above 60 deg,,American red apple,7431d26a65d366d354a4518211660f77
+apple_red_006.jpg,apple_red,apple_red_A,dark background,flashlight,above 60 deg,,American red apple,f03b7ff64fed19638390f761a97abb30
+apple_red_007.jpg,apple_red,apple_red_A,dark background,flashlight,above 60 deg,,American red apple,6e87824a0e2b917894402c27dee6ff6c
+apple_red_008.jpg,apple_red,apple_red_A,in palm,indoor evening,above 60 deg,,American red apple,504923d9698f1dc851882b3c3c3db664
+apple_red_009.jpg,apple_red,apple_red_A,in palm,indoor evening,above 60 deg,,American red apple,5ae224a97536134d1e7cdb6663c853b5
+apple_red_010.jpg,apple_red,apple_red_A,white background,indoor evening,above 60 deg,,American red apple,c8e564768a1386d4860928a4cefb23b9
+apple_red_011.jpg,apple_red,apple_red_A,white background,indoor evening,above 60 deg,,American red apple,b7ec11f14f41b336d40faa2b93e219fb
+apple_red_012.jpg,apple_red,apple_red_A,white background,indoor evening,top,,American red apple,9a985d72e287734d6eebdfbfb4217aa8
+apple_red_013.jpg,apple_red,apple_red_A,white background,indoor evening,top,,American red apple,add1ccbc7552cea20257bdcfc7cc8434
+apple_red_014.jpg,apple_red,apple_red_A,white background,indoor evening,top,,American red apple,6ae84ea2b8c7978ef5cdd0043f3161be
+apple_red_015.jpg,apple_red,apple_red_B,white background,indoor evening,top,,American red apple,fed9631ac4fce08dfc2b0656428999fd
+apple_red_016.jpg,apple_red,apple_red_B,white background,indoor evening,above 60 deg,,American red apple,7d082ebbc0efaa2f96139a106d477af1
+apple_red_017.jpg,apple_red,apple_red_B,white background,indoor evening,top,,American red apple,59f9e2192c79dce66f648576a6e26fff
+apple_red_018.jpg,apple_red,apple_red_B,white background,indoor evening,above 60 deg,,American red apple,4cc6302e1bff45fabf6f53400d6eea97
+apple_red_019.jpg,apple_red,apple_red_B,white background,indoor evening,top,,American red apple,e7c838f1fca57aeb0180479198d20892
+apple_red_020.jpg,apple_red,apple_red_B,in palm,indoor evening,above 60 deg,,American red apple,46986cf49c4461385849293d0f4eb453
+apple_red_021.jpg,apple_red,apple_red_B,in palm,indoor evening,above 60 deg,,American red apple,79db21e9786194f26f305fb83938394e
+apple_red_022.jpg,apple_red,apple_red_B,in palm,indoor evening,top,,American red apple,33e73cb602b248c95e9467d70ec1f476
+apple_red_023.jpg,apple_red,apple_red_B,in palm,natural daylight,top,,American red apple,dae96781f5f412f2abd294c050b49221
+apple_red_024.jpg,apple_red,apple_red_B,in palm,natural daylight,top,,American red apple near-duplicate of apple_red_023.jpg,d417f08492b9a1f33920c863c0f3a9bc
+apple_red_025.jpg,apple_red,apple_red_B,white background,natural daylight,top,,American red apple,175e2c5b71d3b13c03c39d4e890e8080
+apple_red_026.jpg,apple_red,apple_red_B,white background,natural daylight,above 60 deg,,American red apple,7d2b23364266146d2b696a4fd8b4a7a2
+apple_red_027.jpg,apple_red,apple_red_B,white background,natural daylight,above 60 deg,,American red apple,31bac838f5686ea480a8455ff5777e3b
+apple_red_028.jpg,apple_red,apple_red_B,white background,natural daylight,top,,American red apple,109e2566533b0985e001c2830ae6e9b1
+apple_red_029.jpg,apple_red,apple_red_C,white background,natural daylight,top,,American red apple,09e3ddbb333f4e93058456af6ae7db6a
+apple_red_030.jpg,apple_red,apple_red_C,white background,natural daylight,above 60 deg,,American red apple,02c64b16a1b4b9412b497a7bf20c9775
+apple_red_031.jpg,apple_red,apple_red_C,white background,natural daylight,above 60 deg,,American red apple,c9577efc1e74b213ef8a67c4f34d3e47
+apple_red_032.jpg,apple_red,apple_red_C,white background,natural daylight,top,,American red apple,09681ad27ab6146e6c8b121c95fad13d
+apple_red_033.jpg,apple_red,apple_red_C,dark background,natural daylight,top,,American red apple,d20fea7c2f429d62a4bfdbff2ac7306f
+apple_red_034.jpg,apple_red,apple_red_C,dark background,natural daylight,above 60 deg,,American red apple,5e7ef4e276538dc8a664db2e0e48891c
+apple_red_035.jpg,apple_red,apple_red_C,dark background,natural daylight,above 60 deg,,American red apple,eff327a5fc28b4096d1ad8dc1732a12a
+apple_red_036.jpg,apple_red,apple_red_C,dark background,natural daylight,top,,American red apple,961027368492442569f5e0dd809feaff
+apple_red_037.jpg,apple_red,apple_red_C,in palm,natural daylight,above 60 deg,,American red apple,e3c8aa188214215cff187be4250f7288
+apple_red_038.jpg,apple_red,apple_red_C,in palm,natural daylight,top,,American red apple,1be6e41112fc44c776bc9c3df5d74e7a

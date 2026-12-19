@@ -1,0 +1,68 @@
+{
+  "name": "final",
+  "fruits360_root": "data/external/fruits-360",
+  "phone_dir": "data/phone_test",
+  "pilot_dir": "data/pilot_phone",
+  "manifest": "data/manifest_final.csv",
+  "max_train_per_class": 1000,
+  "max_val_per_class": 300,
+  "classes": {
+    "apple_green": [
+      "Apple Granny Smith 1"
+    ],
+    "apple_red": [
+      "Apple Red 1",
+      "Apple Red 2",
+      "Apple Red 3",
+      "Apple Red Delicious 1"
+    ],
+    "lemon": [
+      "Lemon 1",
+      "Lemon Meyer 1"
+    ],
+    "mandarin": [
+      "Mandarine 1",
+      "Clementine 1"
+    ],
+    "orange": [
+      "Orange 1",
+      "Orange 2",
+      "Orange 3",
+      "orange 4",
+      "Orange 5"
+    ],
+    "persimmon": [
+      "Kaki 1"
+    ],
+    "pomegranate": [
+      "Pomegranate 1"
+    ],
+    "tomato": [
+      "Tomato 1",
+      "Tomato 2",
+      "Tomato 3",
+      "Tomato 4",
+      "Tomato 5",
+      "Tomato 7",
+      "Tomato 8",
+      "Tomato 9",
+      "Tomato 10",
+      "Tomato 11",
+      "Tomato Heart 1",
+      "Tomato Maroon 1",
+      "Tomato Maroon 2"
+    ]
+  },
+  "img_size": 96,
+  "batch_size": 128,
+  "scratch_cnn": {
+    "epochs": 15,
+    "lr": 0.003,
+    "weight_decay": 0.0005
+  },
+  "resnet18_ft": {
+    "epochs": 6,
+    "lr": 0.0005,
+    "weight_decay": 0.0001
+  }
+}

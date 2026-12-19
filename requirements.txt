@@ -1,0 +1,6 @@
+# pinned versions used for the pilot runs (CPU). On Colab, install with: pip install -r requirements.txt
+torch==2.16.0
+torchvision==0.29.2
+numpy==2.5.3
+pillow==13.0.0.post1
+matplotlib==3.11.2
