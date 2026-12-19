@@ -7,6 +7,10 @@ For each model (all seeds):
   * selective prediction: threshold chosen on val, coverage-accuracy curve on phone
 If two models are given: paired bootstrap 95% CI of (model_b - model_a) phone macro-F1,
 resampling the SAME phone photos for both models.
+Robustness check (*_cluster fields): photos of the same physical fruit are not independent, so the
+phone side is also resampled by fruit_id (whole fruits drawn with replacement, within each class).
+A class photographed from one fruit only always keeps that fruit, so its fruit-to-fruit variance is
+NOT captured; the README lists those classes.
 
 Usage: python src/evaluate.py --config configs/pilot.json --models scratch_cnn resnet18_ft
 """
@@ -41,6 +45,29 @@ def mf1_seeds(L, y, idx=None):  # mean macro-F1 over seeds (optionally on a resa
     return np.mean([macro_f1(y[idx], l[idx].argmax(1), K) for l in L])
 
 
+def fruit_clusters(paths, y):
+    """Per class, a list of index arrays, one per fruit_id (from <phone_dir>/metadata.csv)."""
+    meta = os.path.join(cfg.get("phone_dir", "data/phone_test"), "metadata.csv")
+    if not os.path.exists(meta): return None
+    fid = {r["file"]: r.get("fruit_id", "") for r in csv.DictReader(open(meta))}
+    ids = [fid.get(os.path.basename(p), "") for p in paths]
+    if not all(ids): return None
+    out = []
+    for k in range(K):
+        groups = {}
+        for i in np.where(y == k)[0]: groups.setdefault(ids[i], []).append(i)
+        out.append([np.array(g) for g in groups.values()])
+    return out
+
+
+def cluster_idx(cl):  # stratified cluster resample: within each class, draw fruits with replacement
+    parts = []
+    for groups in cl:
+        if groups:
+            parts += [groups[j] for j in rng.integers(0, len(groups), len(groups))]
+    return np.concatenate(parts)
+
+
 def ci(x): return [float(np.percentile(x, 2.5)), float(np.percentile(x, 97.5))]
 
 
@@ -53,6 +80,11 @@ for m in a.models:
     nv, nph = len(yv), len(yp); drops = np.empty(a.B)
     for b in range(a.B):
         drops[b] = mf1_seeds(Lv, yv, rng.integers(0, nv, nv)) - mf1_seeds(Lp, yp, rng.integers(0, nph, nph))
+    cl = fruit_clusters(pp, yp); dropc = None
+    if cl is not None:
+        dropc = np.empty(a.B)
+        for b in range(a.B):
+            dropc[b] = mf1_seeds(Lv, yv, rng.integers(0, nv, nv)) - mf1_seeds(Lp, yp, cluster_idx(cl))
     vb = []
     if glob.glob(f"results/predictions/{cfg['name']}_{m}_s*_val_bg.csv"):   # synthetic-background val (judges --bg_aug)
         Lb, yb, _, _ = load(m, "val_bg"); vb = [macro_f1(yb, l.argmax(1), K) for l in Lb]
@@ -60,7 +92,9 @@ for m in a.models:
              val_bg_macro_f1_per_seed=vb, val_bg_macro_f1_mean=float(np.mean(vb)) if vb else None,
              val_macro_f1_mean=float(np.mean(fv)), val_macro_f1_std=float(np.std(fv, ddof=1)) if len(fv) > 1 else 0.0,
              phone_macro_f1_mean=float(np.mean(fp)), phone_macro_f1_std=float(np.std(fp, ddof=1)) if len(fp) > 1 else 0.0,
-             domain_drop=float(np.mean(fv) - np.mean(fp)), domain_drop_ci95=ci(drops))
+             domain_drop=float(np.mean(fv) - np.mean(fp)), domain_drop_ci95=ci(drops),
+             domain_drop_ci95_cluster=ci(dropc) if dropc is not None else None,
+             phone_fruits_per_class={classes[k]: len(g) for k, g in enumerate(cl)} if cl is not None else None)
 
     # calibration + selective prediction per seed (T fitted on val only)
     cal, fig, ax = [], *plt.subplots(1, 2, figsize=(9, 4))
@@ -105,8 +139,14 @@ if len(a.models) == 2:   # main comparison: paired bootstrap over the same phone
     A, Bm = a.models; (La, y, _), (Lb, _, _) = phone_cache[A], phone_cache[Bm]; n = len(y); d = np.empty(a.B)
     for b in range(a.B):
         idx = rng.integers(0, n, n); d[b] = mf1_seeds(Lb, y, idx) - mf1_seeds(La, y, idx)
+    cl = fruit_clusters(phone_cache[A][2], y); dc = None
+    if cl is not None:
+        dc = np.empty(a.B)
+        for b in range(a.B):
+            idx = cluster_idx(cl); dc[b] = mf1_seeds(Lb, y, idx) - mf1_seeds(La, y, idx)
     report["main_comparison"] = dict(diff=f"{Bm} - {A} (phone macro-F1, mean over seeds)",
-                                     point=float(mf1_seeds(Lb, y) - mf1_seeds(La, y)), ci95=ci(d), B=a.B)
+                                     point=float(mf1_seeds(Lb, y) - mf1_seeds(La, y)), ci95=ci(d), B=a.B,
+                                     ci95_cluster=ci(dc) if dc is not None else None)
 
 out = f"results/{cfg['name']}_report.json"; json.dump(report, open(out, "w"), indent=1)
 print(json.dumps(report, indent=1)); print("wrote", out)
