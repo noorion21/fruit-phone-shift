@@ -1,0 +1,2873 @@
+{
+ "scratch_cnn": {
+  "seeds": [
+   "s0",
+   "s1",
+   "s2"
+  ],
+  "val_macro_f1_per_seed": [
+   0.9739355724217338,
+   0.9878497490004458,
+   0.987374741692769
+  ],
+  "phone_macro_f1_per_seed": [
+   0.12868020844986053,
+   0.15381344417627602,
+   0.13995156268312228
+  ],
+  "val_bg_macro_f1_per_seed": [
+   0.6007722869715764,
+   0.49102968771497457,
+   0.5375020003093934
+  ],
+  "val_bg_macro_f1_mean": 0.543101324998648,
+  "val_macro_f1_mean": 0.9830533543716494,
+  "val_macro_f1_std": 0.007899801817149792,
+  "phone_macro_f1_mean": 0.14081507176975294,
+  "phone_macro_f1_std": 0.01258884905290838,
+  "domain_drop": 0.8422382826018965,
+  "domain_drop_ci95": [
+   0.8158874485132267,
+   0.8697050081474502
+  ],
+  "calibration_selective": [
+   {
+    "seed": "s0",
+    "T": 0.8916759722938729,
+    "ece_val_before": 0.013064057216516486,
+    "ece_val_after": 0.011391938748975164,
+    "ece_phone_before": 0.634988434869046,
+    "ece_phone_after": 0.6540624921269368,
+    "threshold": 0.9209422589608778,
+    "phone_coverage": 0.5140845070422535,
+    "phone_selective_acc": 0.1917808219178082,
+    "phone_full_acc": 0.18309859154929578
+   },
+   {
+    "seed": "s1",
+    "T": 0.6183694519035566,
+    "ece_val_before": 0.015652135279078307,
+    "ece_val_after": 0.007241408134548906,
+    "ece_phone_before": 0.5173961929733651,
+    "ece_phone_after": 0.6148812639374497,
+    "threshold": 0.9948289858503107,
+    "phone_coverage": 0.14788732394366197,
+    "phone_selective_acc": 0.2619047619047619,
+    "phone_full_acc": 0.20422535211267606
+   },
+   {
+    "seed": "s2",
+    "T": 0.5411126679613167,
+    "ece_val_before": 0.014916575841709367,
+    "ece_val_after": 0.005493974943815308,
+    "ece_phone_before": 0.5256515971320611,
+    "ece_phone_after": 0.6380958660641922,
+    "threshold": 0.995253312058646,
+    "phone_coverage": 0.20422535211267606,
+    "phone_selective_acc": 0.20689655172413793,
+    "phone_full_acc": 0.1936619718309859
+   }
+  ],
+  "phone_errors_seed0": [
+   {
+    "file": "apple_green_001.jpg",
+    "true": "apple_green",
+    "pred": "apple_red",
+    "conf": 0.969
+   },
+   {
+    "file": "apple_green_002.jpg",
+    "true": "apple_green",
+    "pred": "apple_red",
+    "conf": 0.885
+   },
+   {
+    "file": "apple_green_003.jpg",
+    "true": "apple_green",
+    "pred": "apple_red",
+    "conf": 0.715
+   },
+   {
+    "file": "apple_green_004.jpg",
+    "true": "apple_green",
+    "pred": "lemon",
+    "conf": 0.503
+   },
+   {
+    "file": "apple_green_005.jpg",
+    "true": "apple_green",
+    "pred": "lemon",
+    "conf": 0.721
+   },
+   {
+    "file": "apple_green_006.jpg",
+    "true": "apple_green",
+    "pred": "lemon",
+    "conf": 0.893
+   },
+   {
+    "file": "apple_green_007.jpg",
+    "true": "apple_green",
+    "pred": "lemon",
+    "conf": 0.502
+   },
+   {
+    "file": "apple_green_008.jpg",
+    "true": "apple_green",
+    "pred": "lemon",
+    "conf": 0.902
+   },
+   {
+    "file": "apple_green_009.jpg",
+    "true": "apple_green",
+    "pred": "tomato",
+    "conf": 0.576
+   },
+   {
+    "file": "apple_green_010.jpg",
+    "true": "apple_green",
+    "pred": "tomato",
+    "conf": 0.931
+   },
+   {
+    "file": "apple_green_012.jpg",
+    "true": "apple_green",
+    "pred": "tomato",
+    "conf": 0.811
+   },
+   {
+    "file": "apple_green_013.jpg",
+    "true": "apple_green",
+    "pred": "tomato",
+    "conf": 0.644
+   },
+   {
+    "file": "apple_green_014.jpg",
+    "true": "apple_green",
+    "pred": "tomato",
+    "conf": 0.979
+   },
+   {
+    "file": "apple_green_015.jpg",
+    "true": "apple_green",
+    "pred": "tomato",
+    "conf": 0.895
+   },
+   {
+    "file": "apple_green_016.jpg",
+    "true": "apple_green",
+    "pred": "tomato",
+    "conf": 0.997
+   },
+   {
+    "file": "apple_green_017.jpg",
+    "true": "apple_green",
+    "pred": "tomato",
+    "conf": 0.556
+   },
+   {
+    "file": "apple_green_018.jpg",
+    "true": "apple_green",
+    "pred": "tomato",
+    "conf": 0.987
+   },
+   {
+    "file": "apple_green_019.jpg",
+    "true": "apple_green",
+    "pred": "tomato",
+    "conf": 0.963
+   },
+   {
+    "file": "apple_green_020.jpg",
+    "true": "apple_green",
+    "pred": "tomato",
+    "conf": 0.809
+   },
+   {
+    "file": "apple_green_021.jpg",
+    "true": "apple_green",
+    "pred": "lemon",
+    "conf": 0.513
+   },
+   {
+    "file": "apple_green_022.jpg",
+    "true": "apple_green",
+    "pred": "lemon",
+    "conf": 0.517
+   },
+   {
+    "file": "apple_green_023.jpg",
+    "true": "apple_green",
+    "pred": "lemon",
+    "conf": 0.754
+   },
+   {
+    "file": "apple_green_024.jpg",
+    "true": "apple_green",
+    "pred": "lemon",
+    "conf": 0.845
+   },
+   {
+    "file": "apple_green_025.jpg",
+    "true": "apple_green",
+    "pred": "lemon",
+    "conf": 0.833
+   },
+   {
+    "file": "apple_green_026.jpg",
+    "true": "apple_green",
+    "pred": "persimmon",
+    "conf": 0.765
+   },
+   {
+    "file": "apple_green_027.jpg",
+    "true": "apple_green",
+    "pred": "persimmon",
+    "conf": 0.876
+   },
+   {
+    "file": "apple_green_028.jpg",
+    "true": "apple_green",
+    "pred": "persimmon",
+    "conf": 0.603
+   },
+   {
+    "file": "apple_green_029.jpg",
+    "true": "apple_green",
+    "pred": "lemon",
+    "conf": 0.892
+   },
+   {
+    "file": "apple_green_030.jpg",
+    "true": "apple_green",
+    "pred": "lemon",
+    "conf": 0.549
+   },
+   {
+    "file": "apple_green_031.jpg",
+    "true": "apple_green",
+    "pred": "lemon",
+    "conf": 0.609
+   },
+   {
+    "file": "apple_green_032.jpg",
+    "true": "apple_green",
+    "pred": "tomato",
+    "conf": 0.985
+   },
+   {
+    "file": "apple_green_033.jpg",
+    "true": "apple_green",
+    "pred": "tomato",
+    "conf": 0.996
+   },
+   {
+    "file": "apple_green_034.jpg",
+    "true": "apple_green",
+    "pred": "tomato",
+    "conf": 0.988
+   },
+   {
+    "file": "apple_green_035.jpg",
+    "true": "apple_green",
+    "pred": "tomato",
+    "conf": 0.99
+   },
+   {
+    "file": "apple_red_008.jpg",
+    "true": "apple_red",
+    "pred": "tomato",
+    "conf": 0.995
+   },
+   {
+    "file": "apple_red_009.jpg",
+    "true": "apple_red",
+    "pred": "tomato",
+    "conf": 0.958
+   },
+   {
+    "file": "apple_red_010.jpg",
+    "true": "apple_red",
+    "pred": "tomato",
+    "conf": 0.994
+   },
+   {
+    "file": "apple_red_011.jpg",
+    "true": "apple_red",
+    "pred": "tomato",
+    "conf": 0.864
+   },
+   {
+    "file": "apple_red_012.jpg",
+    "true": "apple_red",
+    "pred": "tomato",
+    "conf": 0.901
+   },
+   {
+    "file": "apple_red_013.jpg",
+    "true": "apple_red",
+    "pred": "tomato",
+    "conf": 0.475
+   },
+   {
+    "file": "apple_red_014.jpg",
+    "true": "apple_red",
+    "pred": "tomato",
+    "conf": 0.967
+   },
+   {
+    "file": "apple_red_015.jpg",
+    "true": "apple_red",
+    "pred": "tomato",
+    "conf": 0.998
+   },
+   {
+    "file": "apple_red_016.jpg",
+    "true": "apple_red",
+    "pred": "tomato",
+    "conf": 0.998
+   },
+   {
+    "file": "apple_red_017.jpg",
+    "true": "apple_red",
+    "pred": "tomato",
+    "conf": 0.998
+   },
+   {
+    "file": "apple_red_018.jpg",
+    "true": "apple_red",
+    "pred": "tomato",
+    "conf": 0.999
+   },
+   {
+    "file": "apple_red_019.jpg",
+    "true": "apple_red",
+    "pred": "tomato",
+    "conf": 0.999
+   },
+   {
+    "file": "apple_red_020.jpg",
+    "true": "apple_red",
+    "pred": "tomato",
+    "conf": 0.852
+   },
+   {
+    "file": "apple_red_021.jpg",
+    "true": "apple_red",
+    "pred": "tomato",
+    "conf": 0.728
+   },
+   {
+    "file": "apple_red_022.jpg",
+    "true": "apple_red",
+    "pred": "tomato",
+    "conf": 0.992
+   },
+   {
+    "file": "apple_red_023.jpg",
+    "true": "apple_red",
+    "pred": "tomato",
+    "conf": 0.988
+   },
+   {
+    "file": "apple_red_024.jpg",
+    "true": "apple_red",
+    "pred": "tomato",
+    "conf": 0.975
+   },
+   {
+    "file": "apple_red_025.jpg",
+    "true": "apple_red",
+    "pred": "tomato",
+    "conf": 0.996
+   },
+   {
+    "file": "apple_red_026.jpg",
+    "true": "apple_red",
+    "pred": "tomato",
+    "conf": 0.999
+   },
+   {
+    "file": "apple_red_027.jpg",
+    "true": "apple_red",
+    "pred": "tomato",
+    "conf": 0.997
+   },
+   {
+    "file": "apple_red_028.jpg",
+    "true": "apple_red",
+    "pred": "tomato",
+    "conf": 0.998
+   },
+   {
+    "file": "apple_red_029.jpg",
+    "true": "apple_red",
+    "pred": "tomato",
+    "conf": 0.996
+   },
+   {
+    "file": "apple_red_030.jpg",
+    "true": "apple_red",
+    "pred": "tomato",
+    "conf": 0.997
+   },
+   {
+    "file": "apple_red_031.jpg",
+    "true": "apple_red",
+    "pred": "tomato",
+    "conf": 0.998
+   },
+   {
+    "file": "apple_red_032.jpg",
+    "true": "apple_red",
+    "pred": "tomato",
+    "conf": 0.997
+   },
+   {
+    "file": "apple_red_033.jpg",
+    "true": "apple_red",
+    "pred": "persimmon",
+    "conf": 0.989
+   },
+   {
+    "file": "apple_red_034.jpg",
+    "true": "apple_red",
+    "pred": "persimmon",
+    "conf": 0.721
+   },
+   {
+    "file": "apple_red_035.jpg",
+    "true": "apple_red",
+    "pred": "persimmon",
+    "conf": 0.912
+   },
+   {
+    "file": "apple_red_036.jpg",
+    "true": "apple_red",
+    "pred": "persimmon",
+    "conf": 0.373
+   },
+   {
+    "file": "apple_red_037.jpg",
+    "true": "apple_red",
+    "pred": "persimmon",
+    "conf": 0.943
+   },
+   {
+    "file": "apple_red_038.jpg",
+    "true": "apple_red",
+    "pred": "persimmon",
+    "conf": 0.816
+   },
+   {
+    "file": "lemon_001.jpg",
+    "true": "lemon",
+    "pred": "tomato",
+    "conf": 0.983
+   },
+   {
+    "file": "lemon_002.jpg",
+    "true": "lemon",
+    "pred": "tomato",
+    "conf": 0.993
+   },
+   {
+    "file": "lemon_003.jpg",
+    "true": "lemon",
+    "pred": "tomato",
+    "conf": 0.997
+   },
+   {
+    "file": "lemon_004.jpg",
+    "true": "lemon",
+    "pred": "tomato",
+    "conf": 0.97
+   },
+   {
+    "file": "lemon_005.jpg",
+    "true": "lemon",
+    "pred": "tomato",
+    "conf": 0.991
+   },
+   {
+    "file": "lemon_006.jpg",
+    "true": "lemon",
+    "pred": "tomato",
+    "conf": 0.978
+   },
+   {
+    "file": "lemon_007.jpg",
+    "true": "lemon",
+    "pred": "tomato",
+    "conf": 0.994
+   },
+   {
+    "file": "lemon_008.jpg",
+    "true": "lemon",
+    "pred": "tomato",
+    "conf": 0.717
+   },
+   {
+    "file": "lemon_009.jpg",
+    "true": "lemon",
+    "pred": "tomato",
+    "conf": 0.91
+   },
+   {
+    "file": "lemon_010.jpg",
+    "true": "lemon",
+    "pred": "tomato",
+    "conf": 0.943
+   },
+   {
+    "file": "lemon_011.jpg",
+    "true": "lemon",
+    "pred": "apple_red",
+    "conf": 0.777
+   },
+   {
+    "file": "lemon_012.jpg",
+    "true": "lemon",
+    "pred": "tomato",
+    "conf": 0.756
+   },
+   {
+    "file": "lemon_013.jpg",
+    "true": "lemon",
+    "pred": "tomato",
+    "conf": 0.816
+   },
+   {
+    "file": "lemon_021.jpg",
+    "true": "lemon",
+    "pred": "persimmon",
+    "conf": 0.548
+   },
+   {
+    "file": "lemon_024.jpg",
+    "true": "lemon",
+    "pred": "apple_red",
+    "conf": 0.616
+   },
+   {
+    "file": "lemon_027.jpg",
+    "true": "lemon",
+    "pred": "apple_red",
+    "conf": 0.462
+   },
+   {
+    "file": "lemon_028.jpg",
+    "true": "lemon",
+    "pred": "tomato",
+    "conf": 0.995
+   },
+   {
+    "file": "lemon_029.jpg",
+    "true": "lemon",
+    "pred": "tomato",
+    "conf": 0.998
+   },
+   {
+    "file": "lemon_030.jpg",
+    "true": "lemon",
+    "pred": "tomato",
+    "conf": 0.996
+   },
+   {
+    "file": "lemon_031.jpg",
+    "true": "lemon",
+    "pred": "tomato",
+    "conf": 0.926
+   },
+   {
+    "file": "lemon_032.jpg",
+    "true": "lemon",
+    "pred": "tomato",
+    "conf": 0.995
+   },
+   {
+    "file": "lemon_033.jpg",
+    "true": "lemon",
+    "pred": "persimmon",
+    "conf": 0.598
+   },
+   {
+    "file": "mandarin_001.jpg",
+    "true": "mandarin",
+    "pred": "apple_red",
+    "conf": 0.954
+   },
+   {
+    "file": "mandarin_002.jpg",
+    "true": "mandarin",
+    "pred": "apple_red",
+    "conf": 0.783
+   },
+   {
+    "file": "mandarin_003.jpg",
+    "true": "mandarin",
+    "pred": "apple_red",
+    "conf": 0.932
+   },
+   {
+    "file": "mandarin_004.jpg",
+    "true": "mandarin",
+    "pred": "apple_red",
+    "conf": 0.599
+   },
+   {
+    "file": "mandarin_005.jpg",
+    "true": "mandarin",
+    "pred": "lemon",
+    "conf": 0.422
+   },
+   {
+    "file": "mandarin_006.jpg",
+    "true": "mandarin",
+    "pred": "lemon",
+    "conf": 0.659
+   },
+   {
+    "file": "mandarin_007.jpg",
+    "true": "mandarin",
+    "pred": "apple_red",
+    "conf": 0.934
+   },
+   {
+    "file": "mandarin_008.jpg",
+    "true": "mandarin",
+    "pred": "persimmon",
+    "conf": 0.933
+   },
+   {
+    "file": "mandarin_009.jpg",
+    "true": "mandarin",
+    "pred": "tomato",
+    "conf": 0.93
+   },
+   {
+    "file": "mandarin_010.jpg",
+    "true": "mandarin",
+    "pred": "tomato",
+    "conf": 0.975
+   },
+   {
+    "file": "mandarin_011.jpg",
+    "true": "mandarin",
+    "pred": "tomato",
+    "conf": 0.668
+   },
+   {
+    "file": "mandarin_012.jpg",
+    "true": "mandarin",
+    "pred": "tomato",
+    "conf": 0.96
+   },
+   {
+    "file": "mandarin_013.jpg",
+    "true": "mandarin",
+    "pred": "apple_red",
+    "conf": 0.612
+   },
+   {
+    "file": "mandarin_014.jpg",
+    "true": "mandarin",
+    "pred": "persimmon",
+    "conf": 0.423
+   },
+   {
+    "file": "mandarin_015.jpg",
+    "true": "mandarin",
+    "pred": "tomato",
+    "conf": 0.989
+   },
+   {
+    "file": "mandarin_016.jpg",
+    "true": "mandarin",
+    "pred": "tomato",
+    "conf": 0.989
+   },
+   {
+    "file": "mandarin_017.jpg",
+    "true": "mandarin",
+    "pred": "tomato",
+    "conf": 0.998
+   },
+   {
+    "file": "mandarin_018.jpg",
+    "true": "mandarin",
+    "pred": "tomato",
+    "conf": 0.935
+   },
+   {
+    "file": "mandarin_019.jpg",
+    "true": "mandarin",
+    "pred": "tomato",
+    "conf": 0.97
+   },
+   {
+    "file": "mandarin_020.jpg",
+    "true": "mandarin",
+    "pred": "persimmon",
+    "conf": 0.934
+   },
+   {
+    "file": "mandarin_021.jpg",
+    "true": "mandarin",
+    "pred": "persimmon",
+    "conf": 0.993
+   },
+   {
+    "file": "mandarin_022.jpg",
+    "true": "mandarin",
+    "pred": "lemon",
+    "conf": 0.561
+   },
+   {
+    "file": "mandarin_023.jpg",
+    "true": "mandarin",
+    "pred": "apple_red",
+    "conf": 0.55
+   },
+   {
+    "file": "mandarin_024.jpg",
+    "true": "mandarin",
+    "pred": "lemon",
+    "conf": 0.416
+   },
+   {
+    "file": "mandarin_025.jpg",
+    "true": "mandarin",
+    "pred": "persimmon",
+    "conf": 0.984
+   },
+   {
+    "file": "mandarin_026.jpg",
+    "true": "mandarin",
+    "pred": "persimmon",
+    "conf": 0.359
+   },
+   {
+    "file": "mandarin_027.jpg",
+    "true": "mandarin",
+    "pred": "persimmon",
+    "conf": 0.798
+   },
+   {
+    "file": "mandarin_028.jpg",
+    "true": "mandarin",
+    "pred": "persimmon",
+    "conf": 0.994
+   },
+   {
+    "file": "mandarin_029.jpg",
+    "true": "mandarin",
+    "pred": "persimmon",
+    "conf": 0.822
+   },
+   {
+    "file": "mandarin_030.jpg",
+    "true": "mandarin",
+    "pred": "tomato",
+    "conf": 0.991
+   },
+   {
+    "file": "mandarin_031.jpg",
+    "true": "mandarin",
+    "pred": "tomato",
+    "conf": 0.998
+   },
+   {
+    "file": "mandarin_032.jpg",
+    "true": "mandarin",
+    "pred": "tomato",
+    "conf": 1.0
+   },
+   {
+    "file": "mandarin_033.jpg",
+    "true": "mandarin",
+    "pred": "tomato",
+    "conf": 0.999
+   },
+   {
+    "file": "mandarin_034.jpg",
+    "true": "mandarin",
+    "pred": "tomato",
+    "conf": 0.993
+   },
+   {
+    "file": "mandarin_035.jpg",
+    "true": "mandarin",
+    "pred": "tomato",
+    "conf": 0.99
+   },
+   {
+    "file": "orange_001.jpg",
+    "true": "orange",
+    "pred": "lemon",
+    "conf": 0.714
+   },
+   {
+    "file": "orange_002.jpg",
+    "true": "orange",
+    "pred": "tomato",
+    "conf": 0.451
+   },
+   {
+    "file": "orange_003.jpg",
+    "true": "orange",
+    "pred": "lemon",
+    "conf": 0.393
+   },
+   {
+    "file": "orange_004.jpg",
+    "true": "orange",
+    "pred": "lemon",
+    "conf": 0.703
+   },
+   {
+    "file": "orange_005.jpg",
+    "true": "orange",
+    "pred": "tomato",
+    "conf": 0.969
+   },
+   {
+    "file": "orange_006.jpg",
+    "true": "orange",
+    "pred": "tomato",
+    "conf": 0.567
+   },
+   {
+    "file": "orange_007.jpg",
+    "true": "orange",
+    "pred": "apple_red",
+    "conf": 0.476
+   },
+   {
+    "file": "orange_008.jpg",
+    "true": "orange",
+    "pred": "lemon",
+    "conf": 0.682
+   },
+   {
+    "file": "orange_009.jpg",
+    "true": "orange",
+    "pred": "tomato",
+    "conf": 0.977
+   },
+   {
+    "file": "orange_010.jpg",
+    "true": "orange",
+    "pred": "lemon",
+    "conf": 0.709
+   },
+   {
+    "file": "orange_011.jpg",
+    "true": "orange",
+    "pred": "persimmon",
+    "conf": 0.99
+   },
+   {
+    "file": "orange_012.jpg",
+    "true": "orange",
+    "pred": "lemon",
+    "conf": 0.832
+   },
+   {
+    "file": "orange_013.jpg",
+    "true": "orange",
+    "pred": "lemon",
+    "conf": 0.558
+   },
+   {
+    "file": "orange_014.jpg",
+    "true": "orange",
+    "pred": "persimmon",
+    "conf": 0.86
+   },
+   {
+    "file": "orange_015.jpg",
+    "true": "orange",
+    "pred": "lemon",
+    "conf": 0.484
+   },
+   {
+    "file": "orange_016.jpg",
+    "true": "orange",
+    "pred": "persimmon",
+    "conf": 0.545
+   },
+   {
+    "file": "orange_017.jpg",
+    "true": "orange",
+    "pred": "persimmon",
+    "conf": 0.751
+   },
+   {
+    "file": "orange_018.jpg",
+    "true": "orange",
+    "pred": "persimmon",
+    "conf": 0.62
+   },
+   {
+    "file": "orange_019.jpg",
+    "true": "orange",
+    "pred": "persimmon",
+    "conf": 0.855
+   },
+   {
+    "file": "orange_020.jpg",
+    "true": "orange",
+    "pred": "persimmon",
+    "conf": 0.794
+   },
+   {
+    "file": "orange_021.jpg",
+    "true": "orange",
+    "pred": "tomato",
+    "conf": 1.0
+   },
+   {
+    "file": "orange_022.jpg",
+    "true": "orange",
+    "pred": "tomato",
+    "conf": 1.0
+   },
+   {
+    "file": "orange_023.jpg",
+    "true": "orange",
+    "pred": "tomato",
+    "conf": 1.0
+   },
+   {
+    "file": "orange_024.jpg",
+    "true": "orange",
+    "pred": "tomato",
+    "conf": 0.998
+   },
+   {
+    "file": "orange_025.jpg",
+    "true": "orange",
+    "pred": "persimmon",
+    "conf": 0.969
+   },
+   {
+    "file": "orange_026.jpg",
+    "true": "orange",
+    "pred": "apple_red",
+    "conf": 1.0
+   },
+   {
+    "file": "orange_027.jpg",
+    "true": "orange",
+    "pred": "apple_red",
+    "conf": 0.866
+   },
+   {
+    "file": "orange_028.jpg",
+    "true": "orange",
+    "pred": "lemon",
+    "conf": 0.865
+   },
+   {
+    "file": "orange_029.jpg",
+    "true": "orange",
+    "pred": "tomato",
+    "conf": 0.995
+   },
+   {
+    "file": "persimmon_002.jpg",
+    "true": "persimmon",
+    "pred": "lemon",
+    "conf": 0.624
+   },
+   {
+    "file": "persimmon_005.jpg",
+    "true": "persimmon",
+    "pred": "lemon",
+    "conf": 0.659
+   },
+   {
+    "file": "persimmon_011.jpg",
+    "true": "persimmon",
+    "pred": "apple_red",
+    "conf": 0.627
+   },
+   {
+    "file": "persimmon_013.jpg",
+    "true": "persimmon",
+    "pred": "apple_red",
+    "conf": 0.987
+   },
+   {
+    "file": "persimmon_014.jpg",
+    "true": "persimmon",
+    "pred": "lemon",
+    "conf": 0.74
+   },
+   {
+    "file": "persimmon_015.jpg",
+    "true": "persimmon",
+    "pred": "lemon",
+    "conf": 0.532
+   },
+   {
+    "file": "persimmon_016.jpg",
+    "true": "persimmon",
+    "pred": "apple_red",
+    "conf": 0.999
+   },
+   {
+    "file": "persimmon_018.jpg",
+    "true": "persimmon",
+    "pred": "apple_red",
+    "conf": 0.576
+   },
+   {
+    "file": "persimmon_019.jpg",
+    "true": "persimmon",
+    "pred": "apple_red",
+    "conf": 0.892
+   },
+   {
+    "file": "persimmon_021.jpg",
+    "true": "persimmon",
+    "pred": "tomato",
+    "conf": 0.99
+   },
+   {
+    "file": "persimmon_022.jpg",
+    "true": "persimmon",
+    "pred": "tomato",
+    "conf": 0.995
+   },
+   {
+    "file": "persimmon_023.jpg",
+    "true": "persimmon",
+    "pred": "apple_red",
+    "conf": 0.49
+   },
+   {
+    "file": "persimmon_024.jpg",
+    "true": "persimmon",
+    "pred": "apple_red",
+    "conf": 0.923
+   },
+   {
+    "file": "persimmon_025.jpg",
+    "true": "persimmon",
+    "pred": "tomato",
+    "conf": 0.885
+   },
+   {
+    "file": "persimmon_026.jpg",
+    "true": "persimmon",
+    "pred": "tomato",
+    "conf": 0.898
+   },
+   {
+    "file": "persimmon_027.jpg",
+    "true": "persimmon",
+    "pred": "tomato",
+    "conf": 0.998
+   },
+   {
+    "file": "persimmon_028.jpg",
+    "true": "persimmon",
+    "pred": "tomato",
+    "conf": 0.994
+   },
+   {
+    "file": "persimmon_029.jpg",
+    "true": "persimmon",
+    "pred": "tomato",
+    "conf": 0.998
+   },
+   {
+    "file": "persimmon_030.jpg",
+    "true": "persimmon",
+    "pred": "tomato",
+    "conf": 0.974
+   },
+   {
+    "file": "persimmon_034.jpg",
+    "true": "persimmon",
+    "pred": "tomato",
+    "conf": 0.999
+   },
+   {
+    "file": "persimmon_035.jpg",
+    "true": "persimmon",
+    "pred": "lemon",
+    "conf": 0.5
+   },
+   {
+    "file": "persimmon_037.jpg",
+    "true": "persimmon",
+    "pred": "tomato",
+    "conf": 0.999
+   },
+   {
+    "file": "persimmon_038.jpg",
+    "true": "persimmon",
+    "pred": "tomato",
+    "conf": 0.948
+   },
+   {
+    "file": "persimmon_039.jpg",
+    "true": "persimmon",
+    "pred": "tomato",
+    "conf": 0.991
+   },
+   {
+    "file": "persimmon_040.jpg",
+    "true": "persimmon",
+    "pred": "tomato",
+    "conf": 0.999
+   },
+   {
+    "file": "persimmon_041.jpg",
+    "true": "persimmon",
+    "pred": "apple_red",
+    "conf": 0.766
+   },
+   {
+    "file": "persimmon_042.jpg",
+    "true": "persimmon",
+    "pred": "tomato",
+    "conf": 0.789
+   },
+   {
+    "file": "persimmon_043.jpg",
+    "true": "persimmon",
+    "pred": "apple_red",
+    "conf": 0.851
+   },
+   {
+    "file": "pomegranate_001.jpg",
+    "true": "pomegranate",
+    "pred": "persimmon",
+    "conf": 0.842
+   },
+   {
+    "file": "pomegranate_002.jpg",
+    "true": "pomegranate",
+    "pred": "persimmon",
+    "conf": 0.643
+   },
+   {
+    "file": "pomegranate_003.jpg",
+    "true": "pomegranate",
+    "pred": "apple_red",
+    "conf": 0.999
+   },
+   {
+    "file": "pomegranate_004.jpg",
+    "true": "pomegranate",
+    "pred": "apple_red",
+    "conf": 0.999
+   },
+   {
+    "file": "pomegranate_005.jpg",
+    "true": "pomegranate",
+    "pred": "apple_red",
+    "conf": 0.999
+   },
+   {
+    "file": "pomegranate_006.jpg",
+    "true": "pomegranate",
+    "pred": "persimmon",
+    "conf": 0.952
+   },
+   {
+    "file": "pomegranate_007.jpg",
+    "true": "pomegranate",
+    "pred": "lemon",
+    "conf": 0.332
+   },
+   {
+    "file": "pomegranate_008.jpg",
+    "true": "pomegranate",
+    "pred": "persimmon",
+    "conf": 0.465
+   },
+   {
+    "file": "pomegranate_009.jpg",
+    "true": "pomegranate",
+    "pred": "apple_red",
+    "conf": 0.997
+   },
+   {
+    "file": "pomegranate_010.jpg",
+    "true": "pomegranate",
+    "pred": "apple_red",
+    "conf": 0.757
+   },
+   {
+    "file": "pomegranate_011.jpg",
+    "true": "pomegranate",
+    "pred": "mandarin",
+    "conf": 0.497
+   },
+   {
+    "file": "pomegranate_012.jpg",
+    "true": "pomegranate",
+    "pred": "persimmon",
+    "conf": 0.957
+   },
+   {
+    "file": "pomegranate_013.jpg",
+    "true": "pomegranate",
+    "pred": "persimmon",
+    "conf": 0.902
+   },
+   {
+    "file": "pomegranate_014.jpg",
+    "true": "pomegranate",
+    "pred": "apple_red",
+    "conf": 0.513
+   },
+   {
+    "file": "pomegranate_015.jpg",
+    "true": "pomegranate",
+    "pred": "persimmon",
+    "conf": 0.48
+   },
+   {
+    "file": "pomegranate_016.jpg",
+    "true": "pomegranate",
+    "pred": "apple_red",
+    "conf": 0.72
+   },
+   {
+    "file": "pomegranate_017.jpg",
+    "true": "pomegranate",
+    "pred": "tomato",
+    "conf": 0.597
+   },
+   {
+    "file": "pomegranate_018.jpg",
+    "true": "pomegranate",
+    "pred": "tomato",
+    "conf": 0.518
+   },
+   {
+    "file": "pomegranate_019.jpg",
+    "true": "pomegranate",
+    "pred": "tomato",
+    "conf": 0.753
+   },
+   {
+    "file": "pomegranate_020.jpg",
+    "true": "pomegranate",
+    "pred": "mandarin",
+    "conf": 0.525
+   },
+   {
+    "file": "pomegranate_021.jpg",
+    "true": "pomegranate",
+    "pred": "tomato",
+    "conf": 0.492
+   },
+   {
+    "file": "pomegranate_022.jpg",
+    "true": "pomegranate",
+    "pred": "apple_red",
+    "conf": 0.931
+   },
+   {
+    "file": "pomegranate_023.jpg",
+    "true": "pomegranate",
+    "pred": "persimmon",
+    "conf": 0.983
+   },
+   {
+    "file": "pomegranate_024.jpg",
+    "true": "pomegranate",
+    "pred": "persimmon",
+    "conf": 0.987
+   },
+   {
+    "file": "pomegranate_025.jpg",
+    "true": "pomegranate",
+    "pred": "apple_red",
+    "conf": 0.639
+   },
+   {
+    "file": "pomegranate_026.jpg",
+    "true": "pomegranate",
+    "pred": "persimmon",
+    "conf": 0.955
+   },
+   {
+    "file": "pomegranate_027.jpg",
+    "true": "pomegranate",
+    "pred": "persimmon",
+    "conf": 0.41
+   },
+   {
+    "file": "pomegranate_028.jpg",
+    "true": "pomegranate",
+    "pred": "apple_red",
+    "conf": 0.576
+   },
+   {
+    "file": "pomegranate_029.jpg",
+    "true": "pomegranate",
+    "pred": "tomato",
+    "conf": 0.941
+   },
+   {
+    "file": "pomegranate_030.jpg",
+    "true": "pomegranate",
+    "pred": "tomato",
+    "conf": 0.823
+   },
+   {
+    "file": "pomegranate_031.jpg",
+    "true": "pomegranate",
+    "pred": "tomato",
+    "conf": 0.295
+   },
+   {
+    "file": "pomegranate_032.jpg",
+    "true": "pomegranate",
+    "pred": "tomato",
+    "conf": 0.781
+   },
+   {
+    "file": "tomato_001.jpg",
+    "true": "tomato",
+    "pred": "persimmon",
+    "conf": 0.606
+   },
+   {
+    "file": "tomato_002.jpg",
+    "true": "tomato",
+    "pred": "persimmon",
+    "conf": 0.959
+   },
+   {
+    "file": "tomato_003.jpg",
+    "true": "tomato",
+    "pred": "persimmon",
+    "conf": 0.947
+   },
+   {
+    "file": "tomato_004.jpg",
+    "true": "tomato",
+    "pred": "persimmon",
+    "conf": 0.94
+   },
+   {
+    "file": "tomato_005.jpg",
+    "true": "tomato",
+    "pred": "persimmon",
+    "conf": 0.996
+   },
+   {
+    "file": "tomato_006.jpg",
+    "true": "tomato",
+    "pred": "persimmon",
+    "conf": 0.973
+   },
+   {
+    "file": "tomato_007.jpg",
+    "true": "tomato",
+    "pred": "persimmon",
+    "conf": 0.995
+   },
+   {
+    "file": "tomato_008.jpg",
+    "true": "tomato",
+    "pred": "persimmon",
+    "conf": 0.978
+   },
+   {
+    "file": "tomato_009.jpg",
+    "true": "tomato",
+    "pred": "apple_red",
+    "conf": 0.994
+   },
+   {
+    "file": "tomato_010.jpg",
+    "true": "tomato",
+    "pred": "apple_red",
+    "conf": 0.953
+   },
+   {
+    "file": "tomato_011.jpg",
+    "true": "tomato",
+    "pred": "apple_red",
+    "conf": 0.989
+   },
+   {
+    "file": "tomato_012.jpg",
+    "true": "tomato",
+    "pred": "apple_red",
+    "conf": 0.998
+   },
+   {
+    "file": "tomato_013.jpg",
+    "true": "tomato",
+    "pred": "apple_red",
+    "conf": 0.661
+   },
+   {
+    "file": "tomato_014.jpg",
+    "true": "tomato",
+    "pred": "apple_red",
+    "conf": 1.0
+   },
+   {
+    "file": "tomato_015.jpg",
+    "true": "tomato",
+    "pred": "apple_red",
+    "conf": 0.999
+   },
+   {
+    "file": "tomato_016.jpg",
+    "true": "tomato",
+    "pred": "apple_red",
+    "conf": 0.999
+   },
+   {
+    "file": "tomato_027.jpg",
+    "true": "tomato",
+    "pred": "persimmon",
+    "conf": 0.998
+   },
+   {
+    "file": "tomato_028.jpg",
+    "true": "tomato",
+    "pred": "persimmon",
+    "conf": 0.991
+   },
+   {
+    "file": "tomato_029.jpg",
+    "true": "tomato",
+    "pred": "persimmon",
+    "conf": 0.775
+   },
+   {
+    "file": "tomato_031.jpg",
+    "true": "tomato",
+    "pred": "apple_red",
+    "conf": 0.619
+   },
+   {
+    "file": "tomato_032.jpg",
+    "true": "tomato",
+    "pred": "persimmon",
+    "conf": 0.903
+   }
+  ]
+ },
+ "resnet18_ft": {
+  "seeds": [
+   "s0",
+   "s1",
+   "s2"
+  ],
+  "val_macro_f1_per_seed": [
+   0.9988178464423292,
+   0.9994097503142062,
+   0.9612747428715317
+  ],
+  "phone_macro_f1_per_seed": [
+   0.1517857142857143,
+   0.17664742427931962,
+   0.12037340907253662
+  ],
+  "val_bg_macro_f1_per_seed": [
+   0.9796461164114305,
+   0.9798654965918456,
+   0.9445109264767507
+  ],
+  "val_bg_macro_f1_mean": 0.9680075131600089,
+  "val_macro_f1_mean": 0.9865007798760224,
+  "val_macro_f1_std": 0.021848393413757796,
+  "phone_macro_f1_mean": 0.14960218254585686,
+  "phone_macro_f1_std": 0.02820047969481255,
+  "domain_drop": 0.8368985973301655,
+  "domain_drop_ci95": [
+   0.8067642757570523,
+   0.8683878569945775
+  ],
+  "calibration_selective": [
+   {
+    "seed": "s0",
+    "T": 0.18925644385896545,
+    "ece_val_before": 0.004504922307882591,
+    "ece_val_after": 0.0007224209972510463,
+    "ece_phone_before": 0.5445372735307766,
+    "ece_phone_after": 0.7444207313365894,
+    "threshold": 0.9999999999997637,
+    "phone_coverage": 0.09507042253521127,
+    "phone_selective_acc": 0.4444444444444444,
+    "phone_full_acc": 0.22183098591549297
+   },
+   {
+    "seed": "s1",
+    "T": 0.40207651784269743,
+    "ece_val_before": 0.0057393991209927255,
+    "ece_val_after": 0.0009885668106352308,
+    "ece_phone_before": 0.5233225720892154,
+    "ece_phone_after": 0.6776590325469889,
+    "threshold": 0.999997635290621,
+    "phone_coverage": 0.16901408450704225,
+    "phone_selective_acc": 0.22916666666666666,
+    "phone_full_acc": 0.2112676056338028
+   },
+   {
+    "seed": "s2",
+    "T": 1.3710988812034117,
+    "ece_val_before": 0.02199013522946274,
+    "ece_val_after": 0.01585260652368979,
+    "ece_phone_before": 0.5786189834855555,
+    "ece_phone_after": 0.489555570839738,
+    "threshold": 0.9501970028035295,
+    "phone_coverage": 0.16901408450704225,
+    "phone_selective_acc": 0.3125,
+    "phone_full_acc": 0.19014084507042253
+   }
+  ],
+  "phone_errors_seed0": [
+   {
+    "file": "apple_green_001.jpg",
+    "true": "apple_green",
+    "pred": "apple_red",
+    "conf": 1.0
+   },
+   {
+    "file": "apple_green_002.jpg",
+    "true": "apple_green",
+    "pred": "apple_red",
+    "conf": 1.0
+   },
+   {
+    "file": "apple_green_003.jpg",
+    "true": "apple_green",
+    "pred": "apple_red",
+    "conf": 0.561
+   },
+   {
+    "file": "apple_green_004.jpg",
+    "true": "apple_green",
+    "pred": "apple_red",
+    "conf": 0.98
+   },
+   {
+    "file": "apple_green_005.jpg",
+    "true": "apple_green",
+    "pred": "apple_red",
+    "conf": 0.928
+   },
+   {
+    "file": "apple_green_006.jpg",
+    "true": "apple_green",
+    "pred": "apple_red",
+    "conf": 0.971
+   },
+   {
+    "file": "apple_green_007.jpg",
+    "true": "apple_green",
+    "pred": "apple_red",
+    "conf": 0.992
+   },
+   {
+    "file": "apple_green_008.jpg",
+    "true": "apple_green",
+    "pred": "apple_red",
+    "conf": 0.947
+   },
+   {
+    "file": "apple_green_012.jpg",
+    "true": "apple_green",
+    "pred": "apple_red",
+    "conf": 1.0
+   },
+   {
+    "file": "apple_green_014.jpg",
+    "true": "apple_green",
+    "pred": "tomato",
+    "conf": 0.972
+   },
+   {
+    "file": "apple_green_015.jpg",
+    "true": "apple_green",
+    "pred": "tomato",
+    "conf": 0.966
+   },
+   {
+    "file": "apple_green_016.jpg",
+    "true": "apple_green",
+    "pred": "tomato",
+    "conf": 1.0
+   },
+   {
+    "file": "apple_green_017.jpg",
+    "true": "apple_green",
+    "pred": "tomato",
+    "conf": 1.0
+   },
+   {
+    "file": "apple_green_018.jpg",
+    "true": "apple_green",
+    "pred": "persimmon",
+    "conf": 1.0
+   },
+   {
+    "file": "apple_green_019.jpg",
+    "true": "apple_green",
+    "pred": "tomato",
+    "conf": 1.0
+   },
+   {
+    "file": "apple_green_020.jpg",
+    "true": "apple_green",
+    "pred": "tomato",
+    "conf": 1.0
+   },
+   {
+    "file": "apple_green_021.jpg",
+    "true": "apple_green",
+    "pred": "tomato",
+    "conf": 0.904
+   },
+   {
+    "file": "apple_green_022.jpg",
+    "true": "apple_green",
+    "pred": "apple_red",
+    "conf": 0.574
+   },
+   {
+    "file": "apple_green_024.jpg",
+    "true": "apple_green",
+    "pred": "tomato",
+    "conf": 0.988
+   },
+   {
+    "file": "apple_green_025.jpg",
+    "true": "apple_green",
+    "pred": "apple_red",
+    "conf": 0.986
+   },
+   {
+    "file": "apple_green_026.jpg",
+    "true": "apple_green",
+    "pred": "apple_red",
+    "conf": 0.785
+   },
+   {
+    "file": "apple_green_027.jpg",
+    "true": "apple_green",
+    "pred": "tomato",
+    "conf": 1.0
+   },
+   {
+    "file": "apple_green_028.jpg",
+    "true": "apple_green",
+    "pred": "tomato",
+    "conf": 0.998
+   },
+   {
+    "file": "apple_green_029.jpg",
+    "true": "apple_green",
+    "pred": "tomato",
+    "conf": 0.762
+   },
+   {
+    "file": "apple_green_030.jpg",
+    "true": "apple_green",
+    "pred": "apple_red",
+    "conf": 1.0
+   },
+   {
+    "file": "apple_green_031.jpg",
+    "true": "apple_green",
+    "pred": "persimmon",
+    "conf": 0.976
+   },
+   {
+    "file": "apple_green_032.jpg",
+    "true": "apple_green",
+    "pred": "tomato",
+    "conf": 1.0
+   },
+   {
+    "file": "apple_green_033.jpg",
+    "true": "apple_green",
+    "pred": "tomato",
+    "conf": 1.0
+   },
+   {
+    "file": "apple_green_034.jpg",
+    "true": "apple_green",
+    "pred": "tomato",
+    "conf": 1.0
+   },
+   {
+    "file": "apple_green_035.jpg",
+    "true": "apple_green",
+    "pred": "tomato",
+    "conf": 1.0
+   },
+   {
+    "file": "apple_red_013.jpg",
+    "true": "apple_red",
+    "pred": "persimmon",
+    "conf": 1.0
+   },
+   {
+    "file": "apple_red_015.jpg",
+    "true": "apple_red",
+    "pred": "tomato",
+    "conf": 1.0
+   },
+   {
+    "file": "apple_red_016.jpg",
+    "true": "apple_red",
+    "pred": "tomato",
+    "conf": 1.0
+   },
+   {
+    "file": "apple_red_017.jpg",
+    "true": "apple_red",
+    "pred": "persimmon",
+    "conf": 0.985
+   },
+   {
+    "file": "apple_red_018.jpg",
+    "true": "apple_red",
+    "pred": "tomato",
+    "conf": 1.0
+   },
+   {
+    "file": "apple_red_019.jpg",
+    "true": "apple_red",
+    "pred": "tomato",
+    "conf": 0.779
+   },
+   {
+    "file": "apple_red_020.jpg",
+    "true": "apple_red",
+    "pred": "tomato",
+    "conf": 1.0
+   },
+   {
+    "file": "apple_red_021.jpg",
+    "true": "apple_red",
+    "pred": "tomato",
+    "conf": 1.0
+   },
+   {
+    "file": "apple_red_022.jpg",
+    "true": "apple_red",
+    "pred": "tomato",
+    "conf": 1.0
+   },
+   {
+    "file": "apple_red_023.jpg",
+    "true": "apple_red",
+    "pred": "tomato",
+    "conf": 1.0
+   },
+   {
+    "file": "apple_red_024.jpg",
+    "true": "apple_red",
+    "pred": "tomato",
+    "conf": 1.0
+   },
+   {
+    "file": "apple_red_025.jpg",
+    "true": "apple_red",
+    "pred": "tomato",
+    "conf": 1.0
+   },
+   {
+    "file": "apple_red_026.jpg",
+    "true": "apple_red",
+    "pred": "tomato",
+    "conf": 1.0
+   },
+   {
+    "file": "apple_red_027.jpg",
+    "true": "apple_red",
+    "pred": "tomato",
+    "conf": 0.993
+   },
+   {
+    "file": "apple_red_028.jpg",
+    "true": "apple_red",
+    "pred": "tomato",
+    "conf": 0.578
+   },
+   {
+    "file": "apple_red_029.jpg",
+    "true": "apple_red",
+    "pred": "tomato",
+    "conf": 0.997
+   },
+   {
+    "file": "apple_red_030.jpg",
+    "true": "apple_red",
+    "pred": "tomato",
+    "conf": 1.0
+   },
+   {
+    "file": "apple_red_031.jpg",
+    "true": "apple_red",
+    "pred": "tomato",
+    "conf": 1.0
+   },
+   {
+    "file": "apple_red_032.jpg",
+    "true": "apple_red",
+    "pred": "persimmon",
+    "conf": 0.807
+   },
+   {
+    "file": "apple_red_034.jpg",
+    "true": "apple_red",
+    "pred": "tomato",
+    "conf": 0.998
+   },
+   {
+    "file": "apple_red_035.jpg",
+    "true": "apple_red",
+    "pred": "persimmon",
+    "conf": 1.0
+   },
+   {
+    "file": "apple_red_037.jpg",
+    "true": "apple_red",
+    "pred": "tomato",
+    "conf": 0.992
+   },
+   {
+    "file": "apple_red_038.jpg",
+    "true": "apple_red",
+    "pred": "persimmon",
+    "conf": 0.964
+   },
+   {
+    "file": "lemon_001.jpg",
+    "true": "lemon",
+    "pred": "persimmon",
+    "conf": 1.0
+   },
+   {
+    "file": "lemon_002.jpg",
+    "true": "lemon",
+    "pred": "tomato",
+    "conf": 1.0
+   },
+   {
+    "file": "lemon_003.jpg",
+    "true": "lemon",
+    "pred": "tomato",
+    "conf": 0.973
+   },
+   {
+    "file": "lemon_004.jpg",
+    "true": "lemon",
+    "pred": "tomato",
+    "conf": 0.719
+   },
+   {
+    "file": "lemon_005.jpg",
+    "true": "lemon",
+    "pred": "persimmon",
+    "conf": 0.793
+   },
+   {
+    "file": "lemon_006.jpg",
+    "true": "lemon",
+    "pred": "persimmon",
+    "conf": 1.0
+   },
+   {
+    "file": "lemon_008.jpg",
+    "true": "lemon",
+    "pred": "persimmon",
+    "conf": 0.986
+   },
+   {
+    "file": "lemon_010.jpg",
+    "true": "lemon",
+    "pred": "persimmon",
+    "conf": 1.0
+   },
+   {
+    "file": "lemon_011.jpg",
+    "true": "lemon",
+    "pred": "persimmon",
+    "conf": 1.0
+   },
+   {
+    "file": "lemon_012.jpg",
+    "true": "lemon",
+    "pred": "persimmon",
+    "conf": 1.0
+   },
+   {
+    "file": "lemon_013.jpg",
+    "true": "lemon",
+    "pred": "persimmon",
+    "conf": 1.0
+   },
+   {
+    "file": "lemon_014.jpg",
+    "true": "lemon",
+    "pred": "persimmon",
+    "conf": 1.0
+   },
+   {
+    "file": "lemon_015.jpg",
+    "true": "lemon",
+    "pred": "apple_red",
+    "conf": 0.974
+   },
+   {
+    "file": "lemon_016.jpg",
+    "true": "lemon",
+    "pred": "persimmon",
+    "conf": 0.979
+   },
+   {
+    "file": "lemon_017.jpg",
+    "true": "lemon",
+    "pred": "apple_red",
+    "conf": 0.856
+   },
+   {
+    "file": "lemon_018.jpg",
+    "true": "lemon",
+    "pred": "apple_red",
+    "conf": 0.766
+   },
+   {
+    "file": "lemon_019.jpg",
+    "true": "lemon",
+    "pred": "persimmon",
+    "conf": 0.859
+   },
+   {
+    "file": "lemon_020.jpg",
+    "true": "lemon",
+    "pred": "apple_red",
+    "conf": 0.875
+   },
+   {
+    "file": "lemon_021.jpg",
+    "true": "lemon",
+    "pred": "persimmon",
+    "conf": 1.0
+   },
+   {
+    "file": "lemon_022.jpg",
+    "true": "lemon",
+    "pred": "persimmon",
+    "conf": 1.0
+   },
+   {
+    "file": "lemon_023.jpg",
+    "true": "lemon",
+    "pred": "persimmon",
+    "conf": 0.999
+   },
+   {
+    "file": "lemon_024.jpg",
+    "true": "lemon",
+    "pred": "persimmon",
+    "conf": 1.0
+   },
+   {
+    "file": "lemon_025.jpg",
+    "true": "lemon",
+    "pred": "persimmon",
+    "conf": 0.989
+   },
+   {
+    "file": "lemon_026.jpg",
+    "true": "lemon",
+    "pred": "apple_red",
+    "conf": 0.982
+   },
+   {
+    "file": "lemon_027.jpg",
+    "true": "lemon",
+    "pred": "persimmon",
+    "conf": 1.0
+   },
+   {
+    "file": "lemon_028.jpg",
+    "true": "lemon",
+    "pred": "tomato",
+    "conf": 1.0
+   },
+   {
+    "file": "lemon_029.jpg",
+    "true": "lemon",
+    "pred": "tomato",
+    "conf": 1.0
+   },
+   {
+    "file": "lemon_030.jpg",
+    "true": "lemon",
+    "pred": "tomato",
+    "conf": 1.0
+   },
+   {
+    "file": "lemon_031.jpg",
+    "true": "lemon",
+    "pred": "tomato",
+    "conf": 1.0
+   },
+   {
+    "file": "lemon_032.jpg",
+    "true": "lemon",
+    "pred": "tomato",
+    "conf": 1.0
+   },
+   {
+    "file": "lemon_033.jpg",
+    "true": "lemon",
+    "pred": "persimmon",
+    "conf": 0.997
+   },
+   {
+    "file": "lemon_034.jpg",
+    "true": "lemon",
+    "pred": "persimmon",
+    "conf": 1.0
+   },
+   {
+    "file": "lemon_035.jpg",
+    "true": "lemon",
+    "pred": "persimmon",
+    "conf": 0.987
+   },
+   {
+    "file": "lemon_036.jpg",
+    "true": "lemon",
+    "pred": "persimmon",
+    "conf": 1.0
+   },
+   {
+    "file": "lemon_037.jpg",
+    "true": "lemon",
+    "pred": "persimmon",
+    "conf": 0.964
+   },
+   {
+    "file": "mandarin_001.jpg",
+    "true": "mandarin",
+    "pred": "persimmon",
+    "conf": 1.0
+   },
+   {
+    "file": "mandarin_002.jpg",
+    "true": "mandarin",
+    "pred": "persimmon",
+    "conf": 0.999
+   },
+   {
+    "file": "mandarin_003.jpg",
+    "true": "mandarin",
+    "pred": "persimmon",
+    "conf": 1.0
+   },
+   {
+    "file": "mandarin_004.jpg",
+    "true": "mandarin",
+    "pred": "apple_red",
+    "conf": 0.581
+   },
+   {
+    "file": "mandarin_005.jpg",
+    "true": "mandarin",
+    "pred": "apple_red",
+    "conf": 0.961
+   },
+   {
+    "file": "mandarin_006.jpg",
+    "true": "mandarin",
+    "pred": "apple_red",
+    "conf": 0.999
+   },
+   {
+    "file": "mandarin_007.jpg",
+    "true": "mandarin",
+    "pred": "apple_red",
+    "conf": 0.761
+   },
+   {
+    "file": "mandarin_008.jpg",
+    "true": "mandarin",
+    "pred": "persimmon",
+    "conf": 1.0
+   },
+   {
+    "file": "mandarin_009.jpg",
+    "true": "mandarin",
+    "pred": "persimmon",
+    "conf": 1.0
+   },
+   {
+    "file": "mandarin_010.jpg",
+    "true": "mandarin",
+    "pred": "persimmon",
+    "conf": 1.0
+   },
+   {
+    "file": "mandarin_011.jpg",
+    "true": "mandarin",
+    "pred": "persimmon",
+    "conf": 1.0
+   },
+   {
+    "file": "mandarin_012.jpg",
+    "true": "mandarin",
+    "pred": "persimmon",
+    "conf": 1.0
+   },
+   {
+    "file": "mandarin_013.jpg",
+    "true": "mandarin",
+    "pred": "apple_red",
+    "conf": 0.887
+   },
+   {
+    "file": "mandarin_014.jpg",
+    "true": "mandarin",
+    "pred": "persimmon",
+    "conf": 1.0
+   },
+   {
+    "file": "mandarin_015.jpg",
+    "true": "mandarin",
+    "pred": "persimmon",
+    "conf": 0.996
+   },
+   {
+    "file": "mandarin_016.jpg",
+    "true": "mandarin",
+    "pred": "tomato",
+    "conf": 0.61
+   },
+   {
+    "file": "mandarin_017.jpg",
+    "true": "mandarin",
+    "pred": "persimmon",
+    "conf": 0.956
+   },
+   {
+    "file": "mandarin_018.jpg",
+    "true": "mandarin",
+    "pred": "persimmon",
+    "conf": 1.0
+   },
+   {
+    "file": "mandarin_019.jpg",
+    "true": "mandarin",
+    "pred": "persimmon",
+    "conf": 0.985
+   },
+   {
+    "file": "mandarin_020.jpg",
+    "true": "mandarin",
+    "pred": "apple_red",
+    "conf": 0.528
+   },
+   {
+    "file": "mandarin_021.jpg",
+    "true": "mandarin",
+    "pred": "persimmon",
+    "conf": 0.976
+   },
+   {
+    "file": "mandarin_022.jpg",
+    "true": "mandarin",
+    "pred": "persimmon",
+    "conf": 1.0
+   },
+   {
+    "file": "mandarin_023.jpg",
+    "true": "mandarin",
+    "pred": "persimmon",
+    "conf": 1.0
+   },
+   {
+    "file": "mandarin_024.jpg",
+    "true": "mandarin",
+    "pred": "tomato",
+    "conf": 0.992
+   },
+   {
+    "file": "mandarin_025.jpg",
+    "true": "mandarin",
+    "pred": "apple_red",
+    "conf": 0.805
+   },
+   {
+    "file": "mandarin_026.jpg",
+    "true": "mandarin",
+    "pred": "persimmon",
+    "conf": 0.945
+   },
+   {
+    "file": "mandarin_027.jpg",
+    "true": "mandarin",
+    "pred": "persimmon",
+    "conf": 1.0
+   },
+   {
+    "file": "mandarin_028.jpg",
+    "true": "mandarin",
+    "pred": "persimmon",
+    "conf": 1.0
+   },
+   {
+    "file": "mandarin_029.jpg",
+    "true": "mandarin",
+    "pred": "tomato",
+    "conf": 0.996
+   },
+   {
+    "file": "mandarin_030.jpg",
+    "true": "mandarin",
+    "pred": "tomato",
+    "conf": 1.0
+   },
+   {
+    "file": "mandarin_031.jpg",
+    "true": "mandarin",
+    "pred": "tomato",
+    "conf": 1.0
+   },
+   {
+    "file": "mandarin_032.jpg",
+    "true": "mandarin",
+    "pred": "tomato",
+    "conf": 1.0
+   },
+   {
+    "file": "mandarin_033.jpg",
+    "true": "mandarin",
+    "pred": "tomato",
+    "conf": 1.0
+   },
+   {
+    "file": "mandarin_034.jpg",
+    "true": "mandarin",
+    "pred": "tomato",
+    "conf": 1.0
+   },
+   {
+    "file": "mandarin_035.jpg",
+    "true": "mandarin",
+    "pred": "tomato",
+    "conf": 1.0
+   },
+   {
+    "file": "orange_001.jpg",
+    "true": "orange",
+    "pred": "lemon",
+    "conf": 1.0
+   },
+   {
+    "file": "orange_002.jpg",
+    "true": "orange",
+    "pred": "lemon",
+    "conf": 1.0
+   },
+   {
+    "file": "orange_003.jpg",
+    "true": "orange",
+    "pred": "lemon",
+    "conf": 1.0
+   },
+   {
+    "file": "orange_004.jpg",
+    "true": "orange",
+    "pred": "lemon",
+    "conf": 1.0
+   },
+   {
+    "file": "orange_005.jpg",
+    "true": "orange",
+    "pred": "lemon",
+    "conf": 1.0
+   },
+   {
+    "file": "orange_006.jpg",
+    "true": "orange",
+    "pred": "lemon",
+    "conf": 1.0
+   },
+   {
+    "file": "orange_007.jpg",
+    "true": "orange",
+    "pred": "lemon",
+    "conf": 0.989
+   },
+   {
+    "file": "orange_008.jpg",
+    "true": "orange",
+    "pred": "persimmon",
+    "conf": 0.551
+   },
+   {
+    "file": "orange_009.jpg",
+    "true": "orange",
+    "pred": "lemon",
+    "conf": 1.0
+   },
+   {
+    "file": "orange_010.jpg",
+    "true": "orange",
+    "pred": "lemon",
+    "conf": 0.952
+   },
+   {
+    "file": "orange_011.jpg",
+    "true": "orange",
+    "pred": "persimmon",
+    "conf": 1.0
+   },
+   {
+    "file": "orange_012.jpg",
+    "true": "orange",
+    "pred": "apple_red",
+    "conf": 0.992
+   },
+   {
+    "file": "orange_013.jpg",
+    "true": "orange",
+    "pred": "persimmon",
+    "conf": 0.997
+   },
+   {
+    "file": "orange_014.jpg",
+    "true": "orange",
+    "pred": "persimmon",
+    "conf": 0.984
+   },
+   {
+    "file": "orange_015.jpg",
+    "true": "orange",
+    "pred": "persimmon",
+    "conf": 1.0
+   },
+   {
+    "file": "orange_016.jpg",
+    "true": "orange",
+    "pred": "persimmon",
+    "conf": 0.982
+   },
+   {
+    "file": "orange_017.jpg",
+    "true": "orange",
+    "pred": "apple_red",
+    "conf": 0.839
+   },
+   {
+    "file": "orange_018.jpg",
+    "true": "orange",
+    "pred": "persimmon",
+    "conf": 0.816
+   },
+   {
+    "file": "orange_019.jpg",
+    "true": "orange",
+    "pred": "persimmon",
+    "conf": 1.0
+   },
+   {
+    "file": "orange_020.jpg",
+    "true": "orange",
+    "pred": "persimmon",
+    "conf": 0.996
+   },
+   {
+    "file": "orange_021.jpg",
+    "true": "orange",
+    "pred": "tomato",
+    "conf": 1.0
+   },
+   {
+    "file": "orange_022.jpg",
+    "true": "orange",
+    "pred": "tomato",
+    "conf": 1.0
+   },
+   {
+    "file": "orange_023.jpg",
+    "true": "orange",
+    "pred": "tomato",
+    "conf": 1.0
+   },
+   {
+    "file": "orange_024.jpg",
+    "true": "orange",
+    "pred": "tomato",
+    "conf": 1.0
+   },
+   {
+    "file": "orange_025.jpg",
+    "true": "orange",
+    "pred": "persimmon",
+    "conf": 1.0
+   },
+   {
+    "file": "orange_026.jpg",
+    "true": "orange",
+    "pred": "persimmon",
+    "conf": 1.0
+   },
+   {
+    "file": "orange_027.jpg",
+    "true": "orange",
+    "pred": "persimmon",
+    "conf": 1.0
+   },
+   {
+    "file": "orange_028.jpg",
+    "true": "orange",
+    "pred": "persimmon",
+    "conf": 1.0
+   },
+   {
+    "file": "orange_029.jpg",
+    "true": "orange",
+    "pred": "tomato",
+    "conf": 0.707
+   },
+   {
+    "file": "persimmon_001.jpg",
+    "true": "persimmon",
+    "pred": "apple_red",
+    "conf": 1.0
+   },
+   {
+    "file": "persimmon_002.jpg",
+    "true": "persimmon",
+    "pred": "apple_red",
+    "conf": 0.997
+   },
+   {
+    "file": "persimmon_005.jpg",
+    "true": "persimmon",
+    "pred": "apple_red",
+    "conf": 0.995
+   },
+   {
+    "file": "persimmon_006.jpg",
+    "true": "persimmon",
+    "pred": "tomato",
+    "conf": 0.737
+   },
+   {
+    "file": "persimmon_011.jpg",
+    "true": "persimmon",
+    "pred": "apple_red",
+    "conf": 0.997
+   },
+   {
+    "file": "persimmon_013.jpg",
+    "true": "persimmon",
+    "pred": "apple_red",
+    "conf": 1.0
+   },
+   {
+    "file": "persimmon_015.jpg",
+    "true": "persimmon",
+    "pred": "apple_red",
+    "conf": 1.0
+   },
+   {
+    "file": "persimmon_016.jpg",
+    "true": "persimmon",
+    "pred": "apple_red",
+    "conf": 1.0
+   },
+   {
+    "file": "persimmon_017.jpg",
+    "true": "persimmon",
+    "pred": "apple_red",
+    "conf": 0.986
+   },
+   {
+    "file": "persimmon_018.jpg",
+    "true": "persimmon",
+    "pred": "apple_red",
+    "conf": 1.0
+   },
+   {
+    "file": "persimmon_019.jpg",
+    "true": "persimmon",
+    "pred": "apple_red",
+    "conf": 1.0
+   },
+   {
+    "file": "persimmon_026.jpg",
+    "true": "persimmon",
+    "pred": "tomato",
+    "conf": 1.0
+   },
+   {
+    "file": "persimmon_029.jpg",
+    "true": "persimmon",
+    "pred": "tomato",
+    "conf": 1.0
+   },
+   {
+    "file": "persimmon_031.jpg",
+    "true": "persimmon",
+    "pred": "tomato",
+    "conf": 0.961
+   },
+   {
+    "file": "persimmon_033.jpg",
+    "true": "persimmon",
+    "pred": "tomato",
+    "conf": 0.923
+   },
+   {
+    "file": "persimmon_034.jpg",
+    "true": "persimmon",
+    "pred": "tomato",
+    "conf": 1.0
+   },
+   {
+    "file": "persimmon_035.jpg",
+    "true": "persimmon",
+    "pred": "tomato",
+    "conf": 0.89
+   },
+   {
+    "file": "persimmon_037.jpg",
+    "true": "persimmon",
+    "pred": "tomato",
+    "conf": 1.0
+   },
+   {
+    "file": "persimmon_038.jpg",
+    "true": "persimmon",
+    "pred": "tomato",
+    "conf": 1.0
+   },
+   {
+    "file": "persimmon_040.jpg",
+    "true": "persimmon",
+    "pred": "tomato",
+    "conf": 1.0
+   },
+   {
+    "file": "pomegranate_001.jpg",
+    "true": "pomegranate",
+    "pred": "persimmon",
+    "conf": 1.0
+   },
+   {
+    "file": "pomegranate_002.jpg",
+    "true": "pomegranate",
+    "pred": "persimmon",
+    "conf": 1.0
+   },
+   {
+    "file": "pomegranate_003.jpg",
+    "true": "pomegranate",
+    "pred": "persimmon",
+    "conf": 1.0
+   },
+   {
+    "file": "pomegranate_004.jpg",
+    "true": "pomegranate",
+    "pred": "mandarin",
+    "conf": 1.0
+   },
+   {
+    "file": "pomegranate_005.jpg",
+    "true": "pomegranate",
+    "pred": "persimmon",
+    "conf": 1.0
+   },
+   {
+    "file": "pomegranate_006.jpg",
+    "true": "pomegranate",
+    "pred": "persimmon",
+    "conf": 1.0
+   },
+   {
+    "file": "pomegranate_007.jpg",
+    "true": "pomegranate",
+    "pred": "persimmon",
+    "conf": 1.0
+   },
+   {
+    "file": "pomegranate_008.jpg",
+    "true": "pomegranate",
+    "pred": "mandarin",
+    "conf": 1.0
+   },
+   {
+    "file": "pomegranate_009.jpg",
+    "true": "pomegranate",
+    "pred": "persimmon",
+    "conf": 1.0
+   },
+   {
+    "file": "pomegranate_010.jpg",
+    "true": "pomegranate",
+    "pred": "persimmon",
+    "conf": 1.0
+   },
+   {
+    "file": "pomegranate_011.jpg",
+    "true": "pomegranate",
+    "pred": "persimmon",
+    "conf": 0.999
+   },
+   {
+    "file": "pomegranate_012.jpg",
+    "true": "pomegranate",
+    "pred": "persimmon",
+    "conf": 1.0
+   },
+   {
+    "file": "pomegranate_013.jpg",
+    "true": "pomegranate",
+    "pred": "persimmon",
+    "conf": 1.0
+   },
+   {
+    "file": "pomegranate_014.jpg",
+    "true": "pomegranate",
+    "pred": "apple_red",
+    "conf": 0.654
+   },
+   {
+    "file": "pomegranate_015.jpg",
+    "true": "pomegranate",
+    "pred": "apple_red",
+    "conf": 0.785
+   },
+   {
+    "file": "pomegranate_016.jpg",
+    "true": "pomegranate",
+    "pred": "persimmon",
+    "conf": 0.986
+   },
+   {
+    "file": "pomegranate_017.jpg",
+    "true": "pomegranate",
+    "pred": "persimmon",
+    "conf": 0.988
+   },
+   {
+    "file": "pomegranate_018.jpg",
+    "true": "pomegranate",
+    "pred": "persimmon",
+    "conf": 0.783
+   },
+   {
+    "file": "pomegranate_019.jpg",
+    "true": "pomegranate",
+    "pred": "persimmon",
+    "conf": 1.0
+   },
+   {
+    "file": "pomegranate_020.jpg",
+    "true": "pomegranate",
+    "pred": "persimmon",
+    "conf": 1.0
+   },
+   {
+    "file": "pomegranate_021.jpg",
+    "true": "pomegranate",
+    "pred": "persimmon",
+    "conf": 0.997
+   },
+   {
+    "file": "pomegranate_022.jpg",
+    "true": "pomegranate",
+    "pred": "orange",
+    "conf": 0.999
+   },
+   {
+    "file": "pomegranate_023.jpg",
+    "true": "pomegranate",
+    "pred": "persimmon",
+    "conf": 1.0
+   },
+   {
+    "file": "pomegranate_024.jpg",
+    "true": "pomegranate",
+    "pred": "apple_red",
+    "conf": 0.999
+   },
+   {
+    "file": "pomegranate_025.jpg",
+    "true": "pomegranate",
+    "pred": "persimmon",
+    "conf": 1.0
+   },
+   {
+    "file": "pomegranate_026.jpg",
+    "true": "pomegranate",
+    "pred": "persimmon",
+    "conf": 1.0
+   },
+   {
+    "file": "pomegranate_027.jpg",
+    "true": "pomegranate",
+    "pred": "persimmon",
+    "conf": 1.0
+   },
+   {
+    "file": "pomegranate_028.jpg",
+    "true": "pomegranate",
+    "pred": "orange",
+    "conf": 0.974
+   },
+   {
+    "file": "pomegranate_029.jpg",
+    "true": "pomegranate",
+    "pred": "persimmon",
+    "conf": 0.944
+   },
+   {
+    "file": "pomegranate_030.jpg",
+    "true": "pomegranate",
+    "pred": "persimmon",
+    "conf": 1.0
+   },
+   {
+    "file": "pomegranate_031.jpg",
+    "true": "pomegranate",
+    "pred": "persimmon",
+    "conf": 1.0
+   },
+   {
+    "file": "pomegranate_032.jpg",
+    "true": "pomegranate",
+    "pred": "tomato",
+    "conf": 1.0
+   },
+   {
+    "file": "tomato_001.jpg",
+    "true": "tomato",
+    "pred": "apple_red",
+    "conf": 1.0
+   },
+   {
+    "file": "tomato_002.jpg",
+    "true": "tomato",
+    "pred": "apple_red",
+    "conf": 1.0
+   },
+   {
+    "file": "tomato_006.jpg",
+    "true": "tomato",
+    "pred": "apple_red",
+    "conf": 0.999
+   },
+   {
+    "file": "tomato_007.jpg",
+    "true": "tomato",
+    "pred": "persimmon",
+    "conf": 1.0
+   },
+   {
+    "file": "tomato_008.jpg",
+    "true": "tomato",
+    "pred": "apple_red",
+    "conf": 1.0
+   },
+   {
+    "file": "tomato_009.jpg",
+    "true": "tomato",
+    "pred": "apple_red",
+    "conf": 1.0
+   },
+   {
+    "file": "tomato_010.jpg",
+    "true": "tomato",
+    "pred": "apple_red",
+    "conf": 1.0
+   },
+   {
+    "file": "tomato_011.jpg",
+    "true": "tomato",
+    "pred": "apple_red",
+    "conf": 1.0
+   },
+   {
+    "file": "tomato_012.jpg",
+    "true": "tomato",
+    "pred": "apple_red",
+    "conf": 1.0
+   },
+   {
+    "file": "tomato_013.jpg",
+    "true": "tomato",
+    "pred": "apple_red",
+    "conf": 1.0
+   },
+   {
+    "file": "tomato_014.jpg",
+    "true": "tomato",
+    "pred": "apple_red",
+    "conf": 1.0
+   },
+   {
+    "file": "tomato_015.jpg",
+    "true": "tomato",
+    "pred": "apple_red",
+    "conf": 1.0
+   },
+   {
+    "file": "tomato_016.jpg",
+    "true": "tomato",
+    "pred": "apple_red",
+    "conf": 1.0
+   },
+   {
+    "file": "tomato_023.jpg",
+    "true": "tomato",
+    "pred": "apple_red",
+    "conf": 1.0
+   },
+   {
+    "file": "tomato_027.jpg",
+    "true": "tomato",
+    "pred": "apple_red",
+    "conf": 0.996
+   },
+   {
+    "file": "tomato_031.jpg",
+    "true": "tomato",
+    "pred": "persimmon",
+    "conf": 0.768
+   },
+   {
+    "file": "tomato_032.jpg",
+    "true": "tomato",
+    "pred": "apple_red",
+    "conf": 0.987
+   }
+  ]
+ },
+ "main_comparison": {
+  "diff": "resnet18_ft - scratch_cnn (phone macro-F1, mean over seeds)",
+  "point": 0.008787110776103918,
+  "ci95": [
+   -0.0186216607362534,
+   0.036820286199695865
+  ],
+  "B": 10000
+ }
+}
