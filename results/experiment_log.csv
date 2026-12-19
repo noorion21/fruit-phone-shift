@@ -1,0 +1,4 @@
+run_id,date,model,variant,seed,augment,epochs,lr,weight_decay,img_size,final_val_macro_f1,train_seconds,device,torch,status,note,command
+pilot_orange_mandarin_scratch_cnn_s0,2026-12-18 23:39,scratch_cnn,scratch_cnn,0,True,8,0.003,0.0005,96,0.9865,559,cpu (x86_64),2.16.0+cu132,ok,,python src/train.py --config configs/pilot.json --model scratch_cnn --seed 0
+pilot_orange_mandarin_scratch_cnn_s1,2026-12-18 23:48,scratch_cnn,scratch_cnn,1,True,8,0.003,0.0005,96,1.0000,550,cpu (x86_64),2.16.0+cu132,ok,,python src/train.py --config configs/pilot.json --model scratch_cnn --seed 1
+pilot_orange_mandarin_scratch_cnn_s2,2026-12-18 23:57,scratch_cnn,scratch_cnn,2,True,8,0.003,0.0005,96,1.0000,548,cpu (x86_64),2.16.0+cu132,ok,,python src/train.py --config configs/pilot.json --model scratch_cnn --seed 2

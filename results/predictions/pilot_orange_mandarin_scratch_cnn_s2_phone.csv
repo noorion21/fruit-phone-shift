@@ -1,0 +1,14 @@
+path,label,group,logit_mandarin,logit_orange
+data/pilot_phone/mandarin/mandarin_5186.jpg,mandarin,phone:mandarin_5186.jpg,3.203134,-3.161285
+data/pilot_phone/mandarin/mandarin_5191.jpg,mandarin,phone:mandarin_5191.jpg,2.671782,-2.486175
+data/pilot_phone/mandarin/mandarin_5192.jpg,mandarin,phone:mandarin_5192.jpg,2.624334,-2.435380
+data/pilot_phone/mandarin/mandarin_5198.jpg,mandarin,phone:mandarin_5198.jpg,-3.716360,3.827210
+data/pilot_phone/mandarin/mandarin_5199.jpg,mandarin,phone:mandarin_5199.jpg,-2.045989,2.134498
+data/pilot_phone/mandarin/mandarin_5200.jpg,mandarin,phone:mandarin_5200.jpg,1.302878,-1.154854
+data/pilot_phone/orange/orange_5187.jpg,orange,phone:orange_5187.jpg,1.701709,-1.632147
+data/pilot_phone/orange/orange_5188.jpg,orange,phone:orange_5188.jpg,2.433949,-2.398076
+data/pilot_phone/orange/orange_5189.jpg,orange,phone:orange_5189.jpg,1.993498,-1.961549
+data/pilot_phone/orange/orange_5190.jpg,orange,phone:orange_5190.jpg,1.085712,-0.909885
+data/pilot_phone/orange/orange_5195.jpg,orange,phone:orange_5195.jpg,-1.315721,1.472130
+data/pilot_phone/orange/orange_5196.jpg,orange,phone:orange_5196.jpg,-5.698932,5.835985
+data/pilot_phone/orange/orange_5197.jpg,orange,phone:orange_5197.jpg,-10.253335,10.453041
