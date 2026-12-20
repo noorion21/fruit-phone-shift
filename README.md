@@ -193,6 +193,8 @@ Trained weights (all 9 final runs, 251 MB): **https://github.com/noorion21/fruit
 
 Final runs: Google Colab, NVIDIA Tesla T4; torch 2.14.1+cu130, torchvision 0.29.1+cu130 (`results/environment_final.txt`). About 4.5 min per scratch run, 2 min per ResNet18 run. The failure gallery: `python src/failure_gallery.py --config configs/final.json --model resnet18_ft`.
 
+**Reproduce a reported number from the saved predictions** (NumPy only, under a second, no GPU or weights): `python scripts/reproduce_number.py` (ResNet18 fine-tuned; add `--model scratch_cnn` or `--seed 1`). It recomputes macro-F1 per seed, the domain drop, *T*, ECE before and after scaling, the threshold and phone coverage from `results/predictions/*.csv`, and checks each against the report.
+
 ## 7. References
 
 - He, K. et al. (2016). Deep residual learning for image recognition. *CVPR*.
