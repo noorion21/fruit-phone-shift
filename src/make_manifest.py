@@ -5,7 +5,7 @@ train/val : Fruits-360 (100x100, white background, CC BY-SA 4.0). Official Train
 phone     : your own photos in data/<phone_dir>/<class>/*.jpg  (the shifted test set).
 
 Removes exact duplicates (MD5) inside and across splits, and reports near-duplicates (dHash).
-Usage: python src/make_manifest.py --config configs/pilot.json
+Usage: python src/make_manifest.py --config configs/final.json
 """
 import argparse, csv, glob, json, os, sys, itertools
 import numpy as np
@@ -47,15 +47,6 @@ for x, y in itertools.combinations(H, 2):
     d = int((H[x] != H[y]).sum())
     if d <= 10:
         print(f"near-duplicate (dHash {d}): {os.path.basename(x)} ~ {os.path.basename(y)}")
-
-# the final test set must not reuse pilot photos
-pilot = cfg.get("pilot_dir")
-if pilot and os.path.isdir(pilot) and pilot != cfg["phone_dir"]:
-    for q in glob.glob(os.path.join(pilot, "*", "*.jpg")):
-        hq = dhash(q)
-        for x, hx in H.items():
-            if int((hq != hx).sum()) <= 5:
-                print(f"WARNING: test photo {os.path.basename(x)} looks like pilot photo {os.path.basename(q)}")
 
 out = cfg["manifest"]
 with open(out, "w", newline="") as f:

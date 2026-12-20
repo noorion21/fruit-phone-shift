@@ -12,7 +12,7 @@ phone side is also resampled by fruit_id (whole fruits drawn with replacement, w
 A class photographed from one fruit only always keeps that fruit, so its fruit-to-fruit variance is
 NOT captured; the README lists those classes.
 
-Usage: python src/evaluate.py --config configs/pilot.json --models scratch_cnn resnet18_ft
+Usage: python src/evaluate.py --config configs/final.json --models scratch_cnn resnet18_ft
 """
 import argparse, csv, glob, json, os, sys
 import numpy as np

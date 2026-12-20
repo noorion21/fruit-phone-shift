@@ -1,7 +1,7 @@
 """One-command demo: classify a new photo, with abstention.
 
-python src/predict.py --config configs/pilot.json --model scratch_cnn \
-    --weights results/checkpoints/pilot_orange_mandarin_scratch_cnn_s0.pt --image my_photo.jpg
+python src/predict.py --config configs/final.json --model resnet18_ft \
+    --weights results/checkpoints/final_resnet18_ft_s0.pt --image my_photo.jpg
 Temperature and threshold are read from the evaluation report (both chosen on validation data).
 """
 import argparse, json, os, sys

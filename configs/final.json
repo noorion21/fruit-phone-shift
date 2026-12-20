@@ -2,7 +2,6 @@
   "name": "final",
   "fruits360_root": "data/external/fruits-360",
   "phone_dir": "data/phone_test",
-  "pilot_dir": "data/pilot_phone",
   "manifest": "data/manifest_final.csv",
   "max_train_per_class": 1000,
   "max_val_per_class": 300,

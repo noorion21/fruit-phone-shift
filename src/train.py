@@ -1,6 +1,6 @@
 """Train one model with one seed, save val + phone logits, append a row to the experiment log.
 
-Usage: python src/train.py --config configs/pilot.json --model scratch_cnn --seed 0
+Usage: python src/train.py --config configs/final.json --model scratch_cnn --seed 0
 Models: scratch_cnn (from-scratch baseline) | resnet18_ft (ImageNet-pretrained, fine-tuned)
 The phone set is only passed through the final model to SAVE logits; nothing is selected on it.
 """

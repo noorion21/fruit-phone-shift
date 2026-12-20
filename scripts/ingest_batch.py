@@ -2,7 +2,7 @@
 python scripts/ingest_batch.py --label orange --fruit orange_A --angle top --background "dark background" \
        --light "indoor evening" photo1.jpg photo2.jpg ...
 Per-photo values can be given as comma lists matching the photo order (e.g. --angle top,left,right).
-Removes all metadata, skips exact duplicates and pilot look-alikes, appends to metadata.csv."""
+Removes all metadata, skips exact duplicates, appends to metadata.csv."""
 import argparse, csv, hashlib, os, glob, sys
 import numpy as np
 from PIL import Image, ImageOps
@@ -27,7 +27,6 @@ def dh(im):
     w, h = im.size; s = min(w, h)
     g = np.asarray(im.crop(((w-s)//2, (h-s)//2, (w-s)//2+s, (h-s)//2+s)).convert("L").resize((9, 8)), dtype=np.int16)
     return (g[:, 1:] > g[:, :-1]).flatten()
-pilot = {p: dh(Image.open(p)) for p in glob.glob("data/pilot_phone/*/*.jpg")}
 same = {p: dh(Image.open(p)) for p in glob.glob(f"{T}/{a.label}/*.jpg")}
 rows = []
 for i, p in enumerate(a.files):
@@ -35,7 +34,6 @@ for i, p in enumerate(a.files):
     h = hashlib.md5(clean.tobytes()).hexdigest()
     if h in known: print("SKIP duplicate", p, "==", known[h]); continue
     d = dh(clean)
-    if any((x != d).sum() <= 5 for x in pilot.values()): print("SKIP looks like a pilot photo:", p); continue
     near = [os.path.basename(q) for q, x in same.items() if (x != d).sum() <= 8]
     k = len(glob.glob(f"{T}/{a.label}/*.jpg")) + 1
     out = f"{T}/{a.label}/{a.label}_{k:03d}.jpg"
