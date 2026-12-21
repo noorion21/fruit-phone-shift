@@ -23,5 +23,5 @@ with torch.no_grad():
     p = torch.softmax(m(x[None]) / rep["T"], 1)[0]
 conf, k = float(p.max()), int(p.argmax())
 print({c: round(float(v), 3) for c, v in zip(classes, p)})
-print(f"prediction: {classes[k]} ({conf:.2f})" if conf >= rep["threshold"]
-      else f"ABSTAIN: confidence {conf:.2f} < threshold {rep['threshold']:.2f} (best guess {classes[k]})")
+print(f"prediction: {classes[k]} ({conf:.4f})" if conf >= rep["threshold"]
+      else f"ABSTAIN: confidence {conf:.4f} < threshold {rep['threshold']:.4f} (best guess {classes[k]})")
